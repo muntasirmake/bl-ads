@@ -1,0 +1,1611 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<template id="__bundler_thumbnail" data-bg-color="#1a1a1a">
+  <svg viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg">
+    <rect width="120" height="80" fill="#1a1a1a"/>
+    <rect x="18" y="14" width="32" height="52" rx="3" fill="#2a2a2a" stroke="#3a3a3a" stroke-width="0.5"/>
+    <rect x="56" y="14" width="46" height="24" rx="3" fill="#2a2a2a" stroke="#3a3a3a" stroke-width="0.5"/>
+    <rect x="56" y="42" width="46" height="24" rx="3" fill="#2a2a2a" stroke="#3a3a3a" stroke-width="0.5"/>
+    <rect x="22" y="18" width="24" height="3" rx="1" fill="#ffffff" opacity="0.7"/>
+    <rect x="22" y="24" width="18" height="2" rx="1" fill="#5a5a5a"/>
+    <rect x="22" y="29" width="18" height="2" rx="1" fill="#5a5a5a"/>
+    <rect x="22" y="34" width="18" height="2" rx="1" fill="#5a5a5a"/>
+    <rect x="22" y="39" width="18" height="2" rx="1" fill="#5a5a5a"/>
+    <rect x="22" y="44" width="18" height="2" rx="1" fill="#5a5a5a"/>
+    <rect x="60" y="18" width="16" height="3" rx="1" fill="#ffffff" opacity="0.7"/>
+    <rect x="60" y="24" width="34" height="2" rx="1" fill="#5a5a5a"/>
+    <rect x="60" y="29" width="28" height="2" rx="1" fill="#5a5a5a"/>
+    <rect x="60" y="46" width="16" height="3" rx="1" fill="#ffffff" opacity="0.7"/>
+    <rect x="60" y="52" width="34" height="2" rx="1" fill="#5a5a5a"/>
+    <rect x="60" y="57" width="22" height="2" rx="1" fill="#5a5a5a"/>
+  </svg>
+</template>
+<helmet>
+<style>
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;height:100%;}
+::-webkit-scrollbar{width:10px;height:10px;}
+::-webkit-scrollbar-thumb{background:#e2e2e2;border-radius:8px;border:2px solid transparent;background-clip:content-box;}
+::-webkit-scrollbar-track{background:transparent;}
+button{font-family:inherit;cursor:pointer;}
+</style>
+</helmet>
+<div style="display:flex;height:100vh;width:100%;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;color:#1f1f1f;background:#fff;overflow:hidden;-webkit-font-smoothing:antialiased;letter-spacing:-0.005em;">
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside style="width:238px;flex:0 0 238px;border-right:1px solid #ededed;background:#fafafa;display:flex;flex-direction:column;padding:18px 14px 16px;">
+    <div style="display:flex;align-items:center;gap:10px;padding:4px 8px 18px;">
+      <div style="width:30px;height:30px;border-radius:8px;background:#1a1a1a;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex:0 0 30px;">T</div>
+      <div style="line-height:1.2;min-width:0;">
+        <div style="font-size:13.5px;font-weight:600;">Banglalink Ads</div>
+        <div style="font-size:11px;color:#8a8a8a;">Banglalink</div>
+      </div>
+    </div>
+
+    <div style="font-size:10.5px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#a3a3a3;padding:4px 8px 8px;">Workspace</div>
+    <nav style="display:flex;flex-direction:column;gap:2px;">
+      <sc-for list="{{ navItems }}" as="item" hint-placeholder-count="4">
+        <sc-if value="{{ item.active }}" hint-placeholder-val="{{ true }}">
+          <button style="display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:none;background:#ededed;color:#1a1a1a;font-size:13px;font-weight:550;padding:9px 10px;border-radius:8px;">
+            <span style="width:5px;height:5px;border-radius:50%;background:#1a1a1a;flex:0 0 5px;"></span>{{ item.label }}
+          </button>
+        </sc-if>
+        <sc-if value="{{ item.inactive }}" hint-placeholder-val="{{ false }}">
+          <button onClick="{{ item.onClick }}" style="display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:none;background:transparent;color:#5c5c5c;font-size:13px;font-weight:450;padding:9px 10px;border-radius:8px;" style-hover="background:#f0f0f0;color:#1a1a1a;">
+            <span style="width:5px;height:5px;border-radius:50%;background:transparent;flex:0 0 5px;"></span>{{ item.label }}
+          </button>
+        </sc-if>
+      </sc-for>
+    </nav>
+
+    <div style="margin-top:auto;border-top:1px solid #ededed;padding:14px 8px 2px;">
+      <div style="font-size:11px;line-height:1.5;color:#9a9a9a;">Convert static media kits into structured planning, requisition, approval, and reporting workflows.</div>
+    </div>
+  </aside>
+
+  <!-- ===== MAIN ===== -->
+  <div style="flex:1;display:flex;flex-direction:column;min-width:0;">
+
+    <!-- HEADER -->
+    <header style="height:62px;flex:0 0 62px;border-bottom:1px solid #ededed;display:flex;align-items:center;justify-content:space-between;padding:0 24px;background:#fff;">
+      <div style="min-width:0;">
+        <div style="font-size:15px;font-weight:600;line-height:1.2;">{{ screenTitle }}</div>
+        <div style="font-size:12px;color:#8a8a8a;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">{{ screenSubtitle }}</div>
+      </div>
+      <div style="display:flex;align-items:center;gap:16px;flex:0 0 auto;">
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span style="font-size:12px;color:#9a9a9a;">View as</span>
+          <div style="display:flex;background:#f1f1f1;border-radius:9px;padding:3px;gap:2px;">
+            <sc-for list="{{ roles }}" as="r" hint-placeholder-count="2">
+              <sc-if value="{{ r.active }}" hint-placeholder-val="{{ true }}">
+                <button style="border:none;background:#fff;color:#1a1a1a;font-size:12.5px;font-weight:550;padding:6px 13px;border-radius:7px;box-shadow:0 1px 2px rgba(0,0,0,0.08);">{{ r.label }}</button>
+              </sc-if>
+              <sc-if value="{{ r.inactive }}" hint-placeholder-val="{{ false }}">
+                <button onClick="{{ r.onClick }}" style="border:none;background:transparent;color:#7a7a7a;font-size:12.5px;font-weight:450;padding:6px 13px;border-radius:7px;" style-hover="color:#1a1a1a;">{{ r.label }}</button>
+              </sc-if>
+            </sc-for>
+          </div>
+        </div>
+        <div style="width:32px;height:32px;border-radius:50%;background:#ededed;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#5c5c5c;">{{ avatarInitials }}</div>
+      </div>
+    </header>
+
+    <!-- ===== INVENTORY PLANNER BODY ===== -->
+    <sc-if value="{{ isInventory }}" hint-placeholder-val="{{ true }}">
+      <div style="flex:1;display:flex;min-height:0;">
+
+        <!-- FILTER PANEL -->
+        <div style="width:262px;flex:0 0 262px;border-right:1px solid #ededed;overflow-y:auto;padding:18px 18px 28px;background:#fcfcfc;">
+
+          <!-- Audience & Context (promoted) -->
+          <div style="background:#fff;border:1px solid #e8e8e8;border-radius:13px;padding:14px 14px 13px;box-shadow:0 1px 2px rgba(0,0,0,0.03);margin-bottom:18px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:3px;">
+              <span style="font-size:12.5px;font-weight:600;">Audience &amp; Context</span>
+              <span style="font-size:9.5px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;background:#f2f2f2;padding:2px 7px;border-radius:5px;">Planning</span>
+            </div>
+            <div style="font-size:11px;line-height:1.45;color:#9a9a9a;margin-bottom:12px;">Shape the plan. Preferences carry into the requisition.</div>
+
+            <sc-for list="{{ contextGroups }}" as="g" hint-placeholder-count="3">
+              <div style="margin-bottom:12px;">
+                <div style="font-size:10.5px;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#a0a0a0;margin-bottom:7px;">{{ g.title }}</div>
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  <sc-for list="{{ g.options }}" as="opt" hint-placeholder-count="4">
+                    <sc-if value="{{ opt.active }}" hint-placeholder-val="{{ false }}">
+                      <button onClick="{{ opt.toggle }}" style="border:1px solid #1a1a1a;background:#1a1a1a;color:#fff;font-size:11.5px;padding:5px 11px;border-radius:20px;">{{ opt.label }}</button>
+                    </sc-if>
+                    <sc-if value="{{ opt.off }}" hint-placeholder-val="{{ true }}">
+                      <button onClick="{{ opt.toggle }}" style="border:1px solid #e0e0e0;background:#fff;color:#5c5c5c;font-size:11.5px;padding:5px 11px;border-radius:20px;" style-hover="border-color:#bdbdbd;color:#1a1a1a;">{{ opt.label }}</button>
+                    </sc-if>
+                  </sc-for>
+                </div>
+              </div>
+            </sc-for>
+
+            <div style="font-size:10px;line-height:1.45;color:#aeaeae;border-top:1px solid #f0f0f0;padding-top:9px;margin-top:2px;">Planning preferences, not guaranteed automated targeting. Subject to Banglalink confirmation.</div>
+          </div>
+
+          <!-- Inventory filters -->
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+            <span style="font-size:12.5px;font-weight:600;">Inventory filters</span>
+            <button onClick="{{ clearAll }}" style="border:none;background:transparent;color:#8a8a8a;font-size:11.5px;padding:0;" style-hover="color:#1a1a1a;">Clear all</button>
+          </div>
+
+          <sc-for list="{{ inventoryGroups }}" as="g" hint-placeholder-count="3">
+            <div style="margin-bottom:16px;">
+              <div style="font-size:10.5px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;margin-bottom:8px;">{{ g.title }}</div>
+              <div style="display:flex;flex-direction:column;gap:2px;">
+                <sc-for list="{{ g.options }}" as="opt" hint-placeholder-count="4">
+                  <button onClick="{{ opt.toggle }}" style="display:flex;align-items:center;gap:9px;width:100%;text-align:left;border:none;background:transparent;padding:5px 4px;border-radius:6px;font-size:12.5px;color:#3a3a3a;" style-hover="background:#f1f1f1;">
+                    <sc-if value="{{ opt.active }}" hint-placeholder-val="{{ false }}">
+                      <span style="width:16px;height:16px;border-radius:5px;background:#1a1a1a;color:#fff;display:flex;align-items:center;justify-content:center;font-size:10px;flex:0 0 16px;">✓</span>
+                    </sc-if>
+                    <sc-if value="{{ opt.off }}" hint-placeholder-val="{{ true }}">
+                      <span style="width:16px;height:16px;border-radius:5px;background:#fff;border:1px solid #d4d4d4;flex:0 0 16px;"></span>
+                    </sc-if>
+                    <span>{{ opt.label }}</span>
+                  </button>
+                </sc-for>
+              </div>
+            </div>
+          </sc-for>
+        </div>
+
+        <!-- INVENTORY GRID -->
+        <div style="flex:1;overflow-y:auto;padding:18px 24px 40px;min-width:0;">
+
+          <!-- live plan summary bar -->
+          <div style="border:1px solid #ededed;background:#fcfcfc;border-radius:12px;padding:11px 14px;margin-bottom:18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+            <span style="font-size:10.5px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;flex:0 0 auto;">Current plan</span>
+            <sc-if value="{{ hasPlan }}" hint-placeholder-val="{{ false }}">
+              <div style="display:flex;flex-wrap:wrap;gap:6px;flex:1;min-width:0;">
+                <sc-for list="{{ planChips }}" as="c" hint-placeholder-count="3">
+                  <span style="display:inline-flex;align-items:center;gap:5px;font-size:11px;color:#3a3a3a;background:#fff;border:1px solid #e2e2e2;padding:3px 5px 3px 9px;border-radius:20px;">{{ c.label }}<button onClick="{{ c.onRemove }}" style="border:none;background:transparent;color:#b8b8b8;font-size:13px;line-height:1;padding:0 1px;" style-hover="color:#1a1a1a;">×</button></span>
+                </sc-for>
+              </div>
+            </sc-if>
+            <sc-if value="{{ noPlan }}" hint-placeholder-val="{{ true }}">
+              <span style="font-size:11.5px;color:#a8a8a8;flex:1;">Select objectives and audience &amp; context to shape this plan.</span>
+            </sc-if>
+            <span style="font-size:11.5px;color:#8a8a8a;flex:0 0 auto;"><span style="color:#1a1a1a;font-weight:600;">{{ resultCount }}</span> placements</span>
+          </div>
+
+          <sc-if value="{{ hasResults }}" hint-placeholder-val="{{ true }}">
+            <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;">
+              <sc-for list="{{ visibleInventory }}" as="item" hint-placeholder-count="6">
+                <div style="border:1px solid #ededed;border-radius:14px;background:#fff;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(0,0,0,0.03);">
+                  <div style="position:relative;height:84px;background:repeating-linear-gradient(45deg,#f4f4f4,#f4f4f4 7px,#ececec 7px,#ececec 14px);display:flex;align-items:center;justify-content:center;border-bottom:1px solid #ededed;">
+                    <span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10.5px;color:#a0a0a0;letter-spacing:0.02em;">{{ item.previewLabel }}</span>
+                    <div style="position:absolute;top:9px;right:9px;display:inline-flex;align-items:center;gap:5px;background:#fff;border:1px solid #eaeaea;padding:3px 8px 3px 7px;border-radius:20px;box-shadow:0 1px 2px rgba(0,0,0,0.04);">
+                      <sc-if value="{{ item.availAvailable }}" hint-placeholder-val="{{ true }}"><span style="width:6px;height:6px;border-radius:50%;background:#1a1a1a;"></span></sc-if>
+                      <sc-if value="{{ item.availLimited }}" hint-placeholder-val="{{ false }}"><span style="width:6px;height:6px;border-radius:50%;background:#fff;border:1.5px solid #1a1a1a;"></span></sc-if>
+                      <sc-if value="{{ item.availConfirm }}" hint-placeholder-val="{{ false }}"><span style="width:6px;height:6px;border-radius:50%;background:#c4c4c4;"></span></sc-if>
+                      <span style="font-size:10px;font-weight:500;color:#6b6b6b;white-space:nowrap;">{{ item.availLabel }}</span>
+                    </div>
+                  </div>
+
+                  <div style="padding:15px 16px 16px;display:flex;flex-direction:column;flex:1;">
+                    <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:8px;">
+                      <div style="font-size:14.5px;font-weight:600;line-height:1.25;">{{ item.name }}</div>
+                      <sc-if value="{{ item.hasType }}" hint-placeholder-val="{{ false }}">
+                        <span style="font-size:10px;font-weight:550;color:#6b6b6b;background:#f3f3f3;border:1px solid #eaeaea;padding:3px 7px;border-radius:6px;white-space:nowrap;flex:0 0 auto;">{{ item.type }}</span>
+                      </sc-if>
+                    </div>
+                    <div style="font-size:12px;color:#7a7a7a;margin-top:5px;">{{ item.objective }}</div>
+
+                    <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:11px;">
+                      <sc-for list="{{ item.platforms }}" as="tag" hint-placeholder-count="2">
+                        <span style="font-size:10.5px;color:#5c5c5c;background:#f5f5f5;padding:3px 8px;border-radius:20px;">{{ tag }}</span>
+                      </sc-for>
+                    </div>
+
+                    <div style="font-size:12px;line-height:1.5;color:#6b6b6b;margin-top:11px;">{{ item.description }}</div>
+
+                    <!-- scannable pricing block -->
+                    <div style="border:1px solid #f0f0f0;background:#fbfbfb;border-radius:11px;padding:12px;margin-top:13px;">
+                      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
+                        <span style="font-size:10.5px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#a0a0a0;">Buying model</span>
+                        <span style="font-size:11px;font-weight:550;color:#1a1a1a;background:#fff;border:1px solid #e8e8e8;padding:3px 9px;border-radius:6px;">{{ item.buyingModel }}</span>
+                      </div>
+
+                      <sc-if value="{{ item.hasPlanToggle }}" hint-placeholder-val="{{ false }}">
+                        <div style="display:flex;background:#f0f0f0;border-radius:8px;padding:3px;gap:2px;margin-bottom:11px;">
+                          <sc-for list="{{ item.planTabs }}" as="tab" hint-placeholder-count="2">
+                            <sc-if value="{{ tab.active }}" hint-placeholder-val="{{ true }}">
+                              <button style="flex:1;border:none;background:#fff;color:#1a1a1a;font-size:11px;font-weight:550;padding:6px 4px;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,0.07);">{{ tab.label }}</button>
+                            </sc-if>
+                            <sc-if value="{{ tab.inactive }}" hint-placeholder-val="{{ false }}">
+                              <button onClick="{{ tab.onClick }}" style="flex:1;border:none;background:transparent;color:#8a8a8a;font-size:11px;font-weight:450;padding:6px 4px;border-radius:6px;" style-hover="color:#1a1a1a;">{{ tab.label }}</button>
+                            </sc-if>
+                          </sc-for>
+                        </div>
+                      </sc-if>
+
+                      <div style="display:flex;align-items:baseline;gap:6px;">
+                        <span style="font-size:21px;font-weight:650;letter-spacing:-0.02em;color:#1a1a1a;line-height:1;">{{ item.amount }}</span>
+                        <span style="font-size:12px;color:#8a8a8a;">{{ item.unit }}</span>
+                      </div>
+                      <sc-if value="{{ item.hasSub }}" hint-placeholder-val="{{ false }}">
+                        <div style="font-size:11px;color:#9a9a9a;margin-top:4px;">{{ item.sub }}</div>
+                      </sc-if>
+                      <sc-if value="{{ item.hasMoments }}" hint-placeholder-val="{{ false }}">
+                        <div style="font-size:11px;color:#9a9a9a;margin-top:8px;border-top:1px solid #f0f0f0;padding-top:8px;"><span style="color:#bdbdbd;">Moments&nbsp;·&nbsp;</span>{{ item.moments }}</div>
+                      </sc-if>
+                    </div>
+
+                    <div style="margin-top:14px;">
+                      <sc-if value="{{ item.notAdded }}" hint-placeholder-val="{{ true }}">
+                        <button onClick="{{ item.onAdd }}" style="width:100%;border:none;background:#1a1a1a;color:#fff;font-size:12.5px;font-weight:550;padding:9px;border-radius:9px;" style-hover="background:#000;">Add to Campaign</button>
+                      </sc-if>
+                      <sc-if value="{{ item.added }}" hint-placeholder-val="{{ false }}">
+                        <button onClick="{{ item.onAdd }}" style="width:100%;border:1px solid #d4d4d4;background:#fff;color:#1a1a1a;font-size:12.5px;font-weight:550;padding:8px;border-radius:9px;display:flex;align-items:center;justify-content:center;gap:6px;" style-hover="background:#f7f7f7;">✓ Added</button>
+                      </sc-if>
+                    </div>
+                  </div>
+                </div>
+              </sc-for>
+            </div>
+          </sc-if>
+          <sc-if value="{{ noResults }}" hint-placeholder-val="{{ false }}">
+            <div style="border:1px dashed #e0e0e0;border-radius:14px;padding:48px;text-align:center;color:#9a9a9a;font-size:13px;">No inventory matches the selected filters.<div style="margin-top:10px;"><button onClick="{{ clearAll }}" style="border:1px solid #d4d4d4;background:#fff;color:#1a1a1a;font-size:12px;padding:7px 14px;border-radius:8px;">Clear filters</button></div></div>
+          </sc-if>
+        </div>
+
+        <!-- CAMPAIGN BASKET -->
+        <div style="width:300px;flex:0 0 300px;border-left:1px solid #ededed;background:#fcfcfc;display:flex;flex-direction:column;min-height:0;">
+          <div style="padding:18px 18px 14px;border-bottom:1px solid #ededed;">
+            <div style="display:flex;align-items:center;justify-content:space-between;">
+              <span style="font-size:13.5px;font-weight:600;">Campaign basket</span>
+              <span style="font-size:11px;font-weight:550;color:#5c5c5c;background:#ededed;padding:2px 9px;border-radius:20px;">{{ basketCount }}</span>
+            </div>
+            <div style="font-size:11.5px;color:#9a9a9a;margin-top:4px;">Selected inventory for this campaign</div>
+          </div>
+
+          <div style="flex:1;overflow-y:auto;padding:14px 16px;min-height:0;">
+            <sc-if value="{{ basketEmpty }}" hint-placeholder-val="{{ true }}">
+              <div style="border:1px dashed #e0e0e0;border-radius:12px;padding:28px 16px;text-align:center;color:#a3a3a3;font-size:12px;line-height:1.5;">No inventory added yet. Use <span style="color:#5c5c5c;">Add to Campaign</span> on a placement.</div>
+            </sc-if>
+            <sc-if value="{{ basketHasItems }}" hint-placeholder-val="{{ false }}">
+              <div style="display:flex;flex-direction:column;gap:9px;">
+                <sc-for list="{{ basketItems }}" as="b" hint-placeholder-count="2">
+                  <div style="border:1px solid #ededed;border-radius:10px;background:#fff;padding:11px 12px;">
+                    <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:8px;">
+                      <div style="font-size:12.5px;font-weight:550;line-height:1.3;">{{ b.name }}</div>
+                      <button onClick="{{ b.onRemove }}" style="border:none;background:transparent;color:#bbb;font-size:15px;line-height:1;padding:0;" style-hover="color:#1a1a1a;">×</button>
+                    </div>
+                    <div style="font-size:11px;color:#8a8a8a;margin-top:3px;">{{ b.rateShort }}</div>
+                  </div>
+                </sc-for>
+              </div>
+
+              <sc-if value="{{ hasPrefs }}" hint-placeholder-val="{{ false }}">
+                <div style="margin-top:16px;">
+                  <div style="font-size:11px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;margin-bottom:8px;">Audience &amp; context</div>
+                  <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                    <sc-for list="{{ prefChips }}" as="c" hint-placeholder-count="3">
+                      <span style="display:inline-flex;align-items:center;gap:5px;font-size:11px;color:#5c5c5c;background:#f1f1f1;border:1px solid #e8e8e8;padding:3px 5px 3px 9px;border-radius:20px;">{{ c.label }}<button onClick="{{ c.onRemove }}" style="border:none;background:transparent;color:#b0b0b0;font-size:13px;line-height:1;padding:0 1px;" style-hover="color:#1a1a1a;">×</button></span>
+                    </sc-for>
+                  </div>
+                  <div style="font-size:10.5px;line-height:1.45;color:#aaa;margin-top:9px;">Planning preferences — subject to Banglalink confirmation.</div>
+                </div>
+              </sc-if>
+            </sc-if>
+          </div>
+
+          <div style="border-top:1px solid #ededed;padding:14px 16px 16px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;font-size:11.5px;color:#9a9a9a;margin-bottom:11px;">
+              <span>Estimated budget</span>
+              <span style="color:#6b6b6b;">Set in Campaign Builder</span>
+            </div>
+            <sc-if value="{{ basketHasItems }}" hint-placeholder-val="{{ false }}">
+              <button onClick="{{ goBuilder }}" style="width:100%;border:none;background:#1a1a1a;color:#fff;font-size:13px;font-weight:550;padding:11px;border-radius:10px;" style-hover="background:#000;">Continue to Campaign Builder</button>
+            </sc-if>
+            <sc-if value="{{ basketEmpty }}" hint-placeholder-val="{{ true }}">
+              <button disabled style="width:100%;border:none;background:#ededed;color:#b0b0b0;font-size:13px;font-weight:550;padding:11px;border-radius:10px;cursor:not-allowed;">Continue to Campaign Builder</button>
+            </sc-if>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <!-- ===== CAMPAIGN BUILDER FORM ===== -->
+    <sc-if value="{{ isBuilderForm }}" hint-placeholder-val="{{ false }}">
+      <div style="flex:1;display:flex;min-height:0;">
+
+        <!-- FORM -->
+        <div style="flex:1;overflow-y:auto;padding:24px 30px 56px;min-width:0;">
+          <div style="max-width:640px;">
+
+            <div style="display:flex;align-items:flex-start;gap:12px;margin-bottom:18px;">
+              <span style="flex:0 0 auto;width:24px;height:24px;border:1px solid #e2e2e2;border-radius:7px;display:flex;align-items:center;justify-content:center;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;color:#8a8a8a;background:#fff;">01</span>
+              <div style="padding-top:1px;">
+                <div style="font-size:13.5px;font-weight:600;line-height:1.2;">Campaign details</div>
+                <div style="font-size:11.5px;color:#9a9a9a;margin-top:2px;">Name the request, set the objective and flight window.</div>
+              </div>
+            </div>
+
+            <div style="margin-bottom:18px;">
+              <label style="display:block;font-size:11px;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#9a9a9a;margin-bottom:6px;">Campaign Name</label>
+              <input value="{{ form.campaignName }}" onInput="{{ fName }}" placeholder="e.g. Brand X — FIFA World Cup 2026" style="width:100%;border:1px solid #e0e0e0;border-radius:9px;padding:10px 12px;font-size:13px;color:#1a1a1a;background:#fff;font-family:inherit;outline:none;" style-focus="border-color:#1a1a1a;" />
+            </div>
+
+            <div style="display:flex;gap:14px;margin-bottom:18px;">
+              <div style="flex:1;">
+                <label style="display:block;font-size:11px;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#9a9a9a;margin-bottom:6px;">Brand Name</label>
+                <input value="{{ form.brand }}" onInput="{{ fBrand }}" placeholder="Brand" style="width:100%;border:1px solid #e0e0e0;border-radius:9px;padding:10px 12px;font-size:13px;color:#1a1a1a;background:#fff;font-family:inherit;outline:none;" style-focus="border-color:#1a1a1a;" />
+              </div>
+              <div style="flex:1;">
+                <label style="display:block;font-size:11px;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#9a9a9a;margin-bottom:6px;">Agency Name</label>
+                <input value="{{ form.agency }}" onInput="{{ fAgency }}" placeholder="Agency" style="width:100%;border:1px solid #e0e0e0;border-radius:9px;padding:10px 12px;font-size:13px;color:#1a1a1a;background:#fff;font-family:inherit;outline:none;" style-focus="border-color:#1a1a1a;" />
+              </div>
+            </div>
+
+            <div style="margin-bottom:18px;">
+              <label style="display:block;font-size:11px;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#9a9a9a;margin-bottom:8px;">Campaign Objective</label>
+              <div style="display:flex;flex-wrap:wrap;gap:7px;">
+                <sc-for list="{{ objOptions }}" as="o" hint-placeholder-count="4">
+                  <sc-if value="{{ o.active }}" hint-placeholder-val="{{ false }}">
+                    <button onClick="{{ o.onClick }}" style="border:1px solid #1a1a1a;background:#1a1a1a;color:#fff;font-size:12px;padding:7px 14px;border-radius:20px;">{{ o.label }}</button>
+                  </sc-if>
+                  <sc-if value="{{ o.inactive }}" hint-placeholder-val="{{ true }}">
+                    <button onClick="{{ o.onClick }}" style="border:1px solid #e0e0e0;background:#fff;color:#5c5c5c;font-size:12px;padding:7px 14px;border-radius:20px;" style-hover="border-color:#bdbdbd;color:#1a1a1a;">{{ o.label }}</button>
+                  </sc-if>
+                </sc-for>
+              </div>
+            </div>
+
+            <div style="display:flex;gap:14px;margin-bottom:7px;">
+              <div style="flex:1;">
+                <label style="display:block;font-size:11px;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#9a9a9a;margin-bottom:6px;">Flight Start</label>
+                <input type="date" value="{{ form.flightStart }}" onInput="{{ fStart }}" style="width:100%;border:1px solid #e0e0e0;border-radius:9px;padding:9px 12px;font-size:13px;color:#1a1a1a;background:#fff;font-family:inherit;outline:none;" style-focus="border-color:#1a1a1a;" />
+              </div>
+              <div style="flex:1;">
+                <label style="display:block;font-size:11px;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#9a9a9a;margin-bottom:6px;">Flight End</label>
+                <input type="date" value="{{ form.flightEnd }}" onInput="{{ fEnd }}" style="width:100%;border:1px solid #e0e0e0;border-radius:9px;padding:9px 12px;font-size:13px;color:#1a1a1a;background:#fff;font-family:inherit;outline:none;" style-focus="border-color:#1a1a1a;" />
+              </div>
+            </div>
+            <div style="font-size:11px;color:#a8a8a8;margin-bottom:18px;">FIFA World Cup 2026 runs 11 Jun – 19 Jul 2026.</div>
+
+            <div style="margin-bottom:6px;">
+              <label style="display:block;font-size:11px;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#9a9a9a;margin-bottom:6px;">Estimated Budget</label>
+              <input value="{{ form.budget }}" onInput="{{ fBudget }}" placeholder="e.g. BDT 50,00,000" style="width:100%;border:1px solid #e0e0e0;border-radius:9px;padding:10px 12px;font-size:13px;color:#1a1a1a;background:#fff;font-family:inherit;outline:none;" style-focus="border-color:#1a1a1a;" />
+            </div>
+
+            <!-- Selected inventory -->
+            <div style="display:flex;align-items:flex-start;gap:12px;margin:30px 0 16px;border-top:1px solid #ededed;padding-top:24px;">
+              <span style="flex:0 0 auto;width:24px;height:24px;border:1px solid #e2e2e2;border-radius:7px;display:flex;align-items:center;justify-content:center;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;color:#8a8a8a;background:#fff;">02</span>
+              <div style="padding-top:1px;">
+                <div style="font-size:13.5px;font-weight:600;line-height:1.2;">Selected inventory</div>
+                <div style="font-size:11.5px;color:#9a9a9a;margin-top:2px;">Placements carried from the planner. Add or remove before submitting.</div>
+              </div>
+            </div>
+            <sc-if value="{{ builderInvHas }}" hint-placeholder-val="{{ false }}">
+              <div style="display:flex;flex-direction:column;gap:8px;">
+                <sc-for list="{{ builderInventory }}" as="b" hint-placeholder-count="2">
+                  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid #ededed;border-radius:10px;background:#fff;padding:11px 13px;">
+                    <div style="min-width:0;">
+                      <div style="font-size:13px;font-weight:550;">{{ b.name }}</div>
+                      <div style="font-size:11.5px;color:#8a8a8a;margin-top:2px;">{{ b.rateShort }}</div>
+                    </div>
+                    <button onClick="{{ b.onRemove }}" style="border:1px solid #e6e6e6;background:#fff;color:#8a8a8a;font-size:11.5px;padding:5px 10px;border-radius:7px;flex:0 0 auto;" style-hover="border-color:#bdbdbd;color:#1a1a1a;">Remove</button>
+                  </div>
+                </sc-for>
+              </div>
+            </sc-if>
+            <sc-if value="{{ builderInvEmpty }}" hint-placeholder-val="{{ true }}">
+              <div style="border:1px dashed #dcdcdc;border-radius:12px;padding:26px 22px;text-align:center;background:#fcfcfc;">
+                <div style="width:34px;height:34px;border-radius:9px;background:#f0f0f0;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;color:#9a9a9a;font-size:18px;font-weight:400;">+</div>
+                <div style="font-size:13px;font-weight:600;color:#3a3a3a;">No inventory selected yet</div>
+                <div style="font-size:12px;color:#9a9a9a;line-height:1.5;margin-top:5px;max-width:300px;margin-left:auto;margin-right:auto;">Choose placements in the Inventory Planner. Your selections and plan tiers carry into this requisition automatically.</div>
+                <button onClick="{{ goInventory }}" style="margin-top:14px;border:1px solid #d4d4d4;background:#fff;color:#1a1a1a;font-size:12px;font-weight:550;padding:8px 16px;border-radius:9px;" style-hover="background:#f7f7f7;">Open Inventory Planner</button>
+              </div>
+            </sc-if>
+
+            <!-- Audience & Context -->
+            <div style="display:flex;align-items:flex-start;gap:12px;margin:30px 0 16px;border-top:1px solid #ededed;padding-top:24px;">
+              <span style="flex:0 0 auto;width:24px;height:24px;border:1px solid #e2e2e2;border-radius:7px;display:flex;align-items:center;justify-content:center;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;color:#8a8a8a;background:#fff;">03</span>
+              <div style="padding-top:1px;">
+                <div style="font-size:13.5px;font-weight:600;line-height:1.2;">Audience &amp; context</div>
+                <div style="font-size:11.5px;color:#9a9a9a;margin-top:2px;">Planning preferences for Banglalink to confirm — not guaranteed automated targeting.</div>
+              </div>
+            </div>
+            <sc-for list="{{ builderContextGroups }}" as="g" hint-placeholder-count="4">
+              <div style="margin-bottom:16px;">
+                <div style="font-size:11px;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#a0a0a0;margin-bottom:8px;">{{ g.title }}</div>
+                <div style="display:flex;flex-wrap:wrap;gap:7px;">
+                  <sc-for list="{{ g.options }}" as="opt" hint-placeholder-count="4">
+                    <sc-if value="{{ opt.active }}" hint-placeholder-val="{{ false }}">
+                      <button onClick="{{ opt.toggle }}" style="border:1px solid #1a1a1a;background:#1a1a1a;color:#fff;font-size:12px;padding:7px 13px;border-radius:20px;">{{ opt.label }}</button>
+                    </sc-if>
+                    <sc-if value="{{ opt.off }}" hint-placeholder-val="{{ true }}">
+                      <button onClick="{{ opt.toggle }}" style="border:1px solid #e0e0e0;background:#fff;color:#5c5c5c;font-size:12px;padding:7px 13px;border-radius:20px;" style-hover="border-color:#bdbdbd;color:#1a1a1a;">{{ opt.label }}</button>
+                    </sc-if>
+                  </sc-for>
+                </div>
+              </div>
+            </sc-for>
+
+            <!-- Creative & delivery -->
+            <div style="display:flex;align-items:flex-start;gap:12px;margin:30px 0 16px;border-top:1px solid #ededed;padding-top:24px;">
+              <span style="flex:0 0 auto;width:24px;height:24px;border:1px solid #e2e2e2;border-radius:7px;display:flex;align-items:center;justify-content:center;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;color:#8a8a8a;background:#fff;">04</span>
+              <div style="padding-top:1px;">
+                <div style="font-size:13.5px;font-weight:600;line-height:1.2;">Creative &amp; delivery</div>
+                <div style="font-size:11.5px;color:#9a9a9a;margin-top:2px;">Where the campaign points, plus any notes for the review team.</div>
+              </div>
+            </div>
+            <div style="margin-bottom:18px;">
+              <label style="display:block;font-size:11px;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#9a9a9a;margin-bottom:6px;">Landing URL / CTA</label>
+              <input value="{{ form.landingUrl }}" onInput="{{ fUrl }}" placeholder="https://" style="width:100%;border:1px solid #e0e0e0;border-radius:9px;padding:10px 12px;font-size:13px;color:#1a1a1a;background:#fff;font-family:inherit;outline:none;" style-focus="border-color:#1a1a1a;" />
+            </div>
+            <div style="margin-bottom:18px;">
+              <label style="display:block;font-size:11px;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#9a9a9a;margin-bottom:6px;">Creative Notes</label>
+              <textarea value="{{ form.creativeNotes }}" onInput="{{ fCreative }}" placeholder="Creative specs, formats, and delivery details." rows="3" style="width:100%;border:1px solid #e0e0e0;border-radius:9px;padding:10px 12px;font-size:13px;color:#1a1a1a;background:#fff;font-family:inherit;outline:none;resize:vertical;line-height:1.5;" style-focus="border-color:#1a1a1a;"></textarea>
+            </div>
+            <div>
+              <label style="display:block;font-size:11px;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#9a9a9a;margin-bottom:6px;">Additional Notes for Banglalink</label>
+              <textarea value="{{ form.bnotes }}" onInput="{{ fNotes }}" placeholder="Anything Banglalink should account for during review." rows="3" style="width:100%;border:1px solid #e0e0e0;border-radius:9px;padding:10px 12px;font-size:13px;color:#1a1a1a;background:#fff;font-family:inherit;outline:none;resize:vertical;line-height:1.5;" style-focus="border-color:#1a1a1a;"></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- SUMMARY -->
+        <div style="width:332px;flex:0 0 332px;border-left:1px solid #ededed;background:#fcfcfc;display:flex;flex-direction:column;min-height:0;">
+          <div style="padding:18px 20px 14px;border-bottom:1px solid #ededed;display:flex;align-items:flex-start;justify-content:space-between;gap:10px;">
+            <div>
+              <div style="font-size:13.5px;font-weight:600;">Requisition summary</div>
+              <div style="font-size:11.5px;color:#9a9a9a;margin-top:3px;">Updates as you build</div>
+            </div>
+            <span style="display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:550;color:#5c5c5c;background:#f1f1f1;border:1px solid #e8e8e8;padding:3px 10px;border-radius:20px;flex:0 0 auto;"><span style="width:5px;height:5px;border-radius:50%;background:#c4c4c4;"></span>Draft</span>
+          </div>
+          <div style="flex:1;overflow-y:auto;padding:16px 20px;min-height:0;">
+            <!-- readiness -->
+            <div>
+              <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+                <span style="font-size:11px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;">Requisition readiness</span>
+                <span style="font-size:11px;color:#8a8a8a;"><span style="color:#1a1a1a;font-weight:600;">{{ readyDone }}</span> of {{ readyTotal }}</span>
+              </div>
+              <div style="height:4px;background:#ededed;border-radius:4px;overflow:hidden;margin-bottom:13px;">
+                <div style="height:100%;background:#1a1a1a;border-radius:4px;width:{{ readyPct }}%;transition:width .25s ease;"></div>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:8px;">
+                <sc-for list="{{ readiness }}" as="r" hint-placeholder-count="6">
+                  <div style="display:flex;align-items:center;gap:8px;font-size:12px;">
+                    <sc-if value="{{ r.done }}" hint-placeholder-val="{{ false }}">
+                      <span style="width:15px;height:15px;border-radius:50%;background:#1a1a1a;color:#fff;display:flex;align-items:center;justify-content:center;font-size:9px;flex:0 0 15px;">✓</span>
+                      <span style="color:#3a3a3a;">{{ r.label }}</span>
+                    </sc-if>
+                    <sc-if value="{{ r.notDone }}" hint-placeholder-val="{{ true }}">
+                      <span style="width:15px;height:15px;border-radius:50%;border:1.5px solid #d6d6d6;flex:0 0 15px;"></span>
+                      <span style="color:#9a9a9a;">{{ r.label }}</span>
+                    </sc-if>
+                    <sc-if value="{{ r.showRequired }}" hint-placeholder-val="{{ false }}">
+                      <span style="font-size:9.5px;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#b8b8b8;margin-left:auto;">Required</span>
+                    </sc-if>
+                  </div>
+                </sc-for>
+              </div>
+            </div>
+
+            <div style="border-top:1px solid #ededed;margin-top:16px;padding-top:14px;display:flex;flex-direction:column;gap:11px;">
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;font-size:12.5px;"><span style="color:#9a9a9a;flex:0 0 auto;">Campaign</span><span style="text-align:right;font-weight:500;">{{ sumCampaign }}</span></div>
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;font-size:12.5px;"><span style="color:#9a9a9a;">Brand</span><span style="text-align:right;">{{ sumBrand }}</span></div>
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;font-size:12.5px;"><span style="color:#9a9a9a;">Agency</span><span style="text-align:right;">{{ sumAgency }}</span></div>
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;font-size:12.5px;"><span style="color:#9a9a9a;">Objective</span><span style="text-align:right;">{{ sumObjective }}</span></div>
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;font-size:12.5px;"><span style="color:#9a9a9a;flex:0 0 auto;">Flight</span><span style="text-align:right;">{{ flightLabel }}</span></div>
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;font-size:12.5px;"><span style="color:#9a9a9a;">Est. budget</span><span style="text-align:right;">{{ sumBudget }}</span></div>
+            </div>
+
+            <div style="border-top:1px solid #ededed;margin-top:15px;padding-top:14px;">
+              <div style="font-size:11px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;margin-bottom:9px;">Selected inventory · {{ builderInvCount }}</div>
+              <sc-if value="{{ builderInvHas }}" hint-placeholder-val="{{ false }}">
+                <div style="display:flex;flex-direction:column;gap:6px;">
+                  <sc-for list="{{ builderInventory }}" as="b" hint-placeholder-count="2">
+                    <div style="font-size:12px;color:#3a3a3a;display:flex;align-items:center;gap:7px;"><span style="width:4px;height:4px;border-radius:50%;background:#1a1a1a;flex:0 0 4px;"></span>{{ b.name }}</div>
+                  </sc-for>
+                </div>
+              </sc-if>
+              <sc-if value="{{ builderInvEmpty }}" hint-placeholder-val="{{ true }}">
+                <div style="font-size:12px;color:#bdbdbd;">None selected</div>
+              </sc-if>
+            </div>
+
+            <sc-if value="{{ hasBuilderPrefs }}" hint-placeholder-val="{{ false }}">
+              <div style="border-top:1px solid #ededed;margin-top:15px;padding-top:14px;">
+                <div style="font-size:11px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;margin-bottom:9px;">Audience &amp; context</div>
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  <sc-for list="{{ builderPrefChips }}" as="c" hint-placeholder-count="3">
+                    <span style="font-size:11px;color:#5c5c5c;background:#f1f1f1;border:1px solid #e8e8e8;padding:3px 9px;border-radius:20px;">{{ c }}</span>
+                  </sc-for>
+                </div>
+              </div>
+            </sc-if>
+          </div>
+
+          <div style="border-top:1px solid #ededed;padding:14px 20px 18px;">
+            <div style="font-size:10.5px;line-height:1.5;color:#aaa;margin-bottom:12px;">Submitted requisitions are reviewed and activated manually by Banglalink. Final inventory, targeting, pricing, and go-live are confirmed during review.</div>
+            <sc-if value="{{ canSubmit }}" hint-placeholder-val="{{ false }}">
+              <button onClick="{{ submitReq }}" style="width:100%;border:none;background:#1a1a1a;color:#fff;font-size:13px;font-weight:550;padding:11px;border-radius:10px;" style-hover="background:#000;">Submit Requisition</button>
+            </sc-if>
+            <sc-if value="{{ cannotSubmit }}" hint-placeholder-val="{{ true }}">
+              <button disabled style="width:100%;border:none;background:#ededed;color:#b0b0b0;font-size:13px;font-weight:550;padding:11px;border-radius:10px;cursor:not-allowed;">Submit Requisition</button>
+              <div style="font-size:10.5px;color:#b0b0b0;text-align:center;margin-top:8px;">Add a campaign name and at least one placement.</div>
+            </sc-if>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <!-- ===== REQUISITION SUBMITTED ===== -->
+    <sc-if value="{{ isSubmitted }}" hint-placeholder-val="{{ false }}">
+      <div style="flex:1;display:flex;align-items:center;justify-content:center;background:#fcfcfc;padding:24px;">
+        <div style="width:100%;max-width:440px;text-align:center;">
+          <div style="width:48px;height:48px;border-radius:50%;background:#1a1a1a;color:#fff;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;font-size:20px;">✓</div>
+          <div style="font-size:18px;font-weight:600;letter-spacing:-0.01em;">Requisition submitted to Banglalink for review.</div>
+          <div style="font-size:13px;color:#8a8a8a;margin-top:8px;line-height:1.5;">Banglalink will confirm inventory, pricing, and activation manually. You can track status in the Approval Console.</div>
+
+          <div style="border:1px solid #ededed;border-radius:13px;background:#fff;padding:16px 18px;margin-top:22px;text-align:left;box-shadow:0 1px 2px rgba(0,0,0,0.03);">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+              <span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;font-weight:600;">{{ lastReq.id }}</span>
+              <span style="display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:550;color:#5c5c5c;background:#f1f1f1;border:1px solid #e8e8e8;padding:3px 10px;border-radius:20px;"><span style="width:5px;height:5px;border-radius:50%;background:#1a1a1a;"></span>Submitted</span>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:8px;font-size:12.5px;">
+              <div style="display:flex;justify-content:space-between;gap:12px;"><span style="color:#9a9a9a;">Campaign</span><span style="text-align:right;font-weight:500;">{{ sumCampaign }}</span></div>
+              <div style="display:flex;justify-content:space-between;gap:12px;"><span style="color:#9a9a9a;">Inventory</span><span style="text-align:right;">{{ builderInvCount }} placements</span></div>
+              <div style="display:flex;justify-content:space-between;gap:12px;"><span style="color:#9a9a9a;">Flight</span><span style="text-align:right;">{{ flightLabel }}</span></div>
+              <div style="display:flex;justify-content:space-between;gap:12px;"><span style="color:#9a9a9a;">Est. budget</span><span style="text-align:right;">{{ sumBudget }}</span></div>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:10px;margin-top:20px;">
+            <button onClick="{{ goApprovals }}" style="flex:1;border:none;background:#1a1a1a;color:#fff;font-size:12.5px;font-weight:550;padding:10px;border-radius:10px;" style-hover="background:#000;">View in Approval Console</button>
+            <button onClick="{{ newCampaign }}" style="flex:0 0 auto;border:1px solid #d4d4d4;background:#fff;color:#1a1a1a;font-size:12.5px;font-weight:550;padding:10px 16px;border-radius:10px;" style-hover="background:#f7f7f7;">New campaign</button>
+          </div>
+        </div>
+      </div>
+    </sc-if>
+
+    <!-- ===== APPROVAL CONSOLE ===== -->
+    <sc-if value="{{ isApprovals }}" hint-placeholder-val="{{ false }}">
+
+      <!-- role gate for agency users -->
+      <sc-if value="{{ isApprovalsGate }}" hint-placeholder-val="{{ false }}">
+        <div style="flex:1;display:flex;align-items:center;justify-content:center;background:#fcfcfc;padding:24px;">
+          <div style="width:100%;max-width:420px;text-align:center;">
+            <div style="width:44px;height:44px;border-radius:12px;background:#ededed;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;color:#9a9a9a;font-size:18px;">⚷</div>
+            <div style="font-size:16px;font-weight:600;letter-spacing:-0.01em;">Banglalink reviewers only</div>
+            <div style="font-size:13px;color:#8a8a8a;line-height:1.5;margin-top:8px;">The Approval Console is where Banglalink manually reviews, confirms, and activates submitted requisitions. Switch to the Banglalink Admin view to continue.</div>
+            <button onClick="{{ switchAdmin }}" style="margin-top:18px;border:none;background:#1a1a1a;color:#fff;font-size:12.5px;font-weight:550;padding:9px 18px;border-radius:9px;" style-hover="background:#000;">Switch to Banglalink Admin</button>
+          </div>
+        </div>
+      </sc-if>
+
+      <!-- admin console -->
+      <sc-if value="{{ isApprovalsAdmin }}" hint-placeholder-val="{{ true }}">
+        <div style="flex:1;display:flex;min-height:0;">
+
+          <!-- REQUISITION LIST -->
+          <div style="width:344px;flex:0 0 344px;border-right:1px solid #ededed;background:#fcfcfc;display:flex;flex-direction:column;min-height:0;">
+            <div style="padding:18px 18px 14px;border-bottom:1px solid #ededed;">
+              <div style="display:flex;align-items:center;justify-content:space-between;">
+                <span style="font-size:13.5px;font-weight:600;">Requisitions</span>
+                <span style="font-size:11px;font-weight:550;color:#5c5c5c;background:#ededed;padding:2px 9px;border-radius:20px;">{{ reqCount }}</span>
+              </div>
+              <div style="font-size:11.5px;color:#9a9a9a;margin-top:4px;">Submitted by agencies for review</div>
+            </div>
+            <div style="flex:1;overflow-y:auto;padding:12px 12px 18px;min-height:0;display:flex;flex-direction:column;gap:8px;">
+              <sc-for list="{{ reqRows }}" as="r" hint-placeholder-count="5">
+                <button onClick="{{ r.onSelect }}" style="text-align:left;border:1px solid #ededed;border-radius:11px;background:{{ r.bg }};padding:12px 13px;display:flex;flex-direction:column;gap:8px;" style-hover="border-color:#d8d8d8;">
+                  <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:8px;">
+                    <div style="min-width:0;">
+                      <div style="font-size:13px;font-weight:600;line-height:1.25;">{{ r.campaign }}</div>
+                      <div style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10.5px;color:#a0a0a0;margin-top:3px;">{{ r.id }}</div>
+                    </div>
+                    <span style="display:inline-flex;align-items:center;gap:5px;font-size:10px;font-weight:550;color:#5c5c5c;background:#fff;border:1px solid #e8e8e8;padding:3px 8px;border-radius:20px;white-space:nowrap;flex:0 0 auto;">
+                      <sc-if value="{{ r.kSolid }}" hint-placeholder-val="{{ false }}"><span style="width:5px;height:5px;border-radius:50%;background:#1a1a1a;"></span></sc-if>
+                      <sc-if value="{{ r.kRing }}" hint-placeholder-val="{{ false }}"><span style="width:6px;height:6px;border-radius:50%;background:#fff;border:1.5px solid #1a1a1a;"></span></sc-if>
+                      <sc-if value="{{ r.kGrey }}" hint-placeholder-val="{{ true }}"><span style="width:5px;height:5px;border-radius:50%;background:#c4c4c4;"></span></sc-if>
+                      {{ r.status }}
+                    </span>
+                  </div>
+                  <div style="font-size:11px;color:#8a8a8a;">{{ r.brand }} · {{ r.agency }}</div>
+                  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11px;color:#9a9a9a;">
+                    <span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">{{ r.dates }}</span>
+                    <span style="color:#5c5c5c;font-weight:500;white-space:nowrap;flex:0 0 auto;">{{ r.budget }}</span>
+                  </div>
+                </button>
+              </sc-for>
+            </div>
+          </div>
+
+          <!-- DETAIL -->
+          <div style="flex:1;overflow-y:auto;min-width:0;background:#fff;">
+            <sc-if value="{{ hasDet }}" hint-placeholder-val="{{ true }}">
+              <div style="max-width:760px;padding:24px 30px 56px;">
+
+                <!-- header -->
+                <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px;">
+                  <div style="min-width:0;">
+                    <div style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;color:#9a9a9a;">{{ det.id }}</div>
+                    <div style="font-size:19px;font-weight:600;letter-spacing:-0.01em;line-height:1.2;margin-top:4px;">{{ det.campaign }}</div>
+                    <div style="font-size:13px;color:#8a8a8a;margin-top:5px;">{{ det.brand }} · {{ det.agency }} · {{ det.objective }}</div>
+                  </div>
+                  <span style="display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:550;color:#3a3a3a;background:#f1f1f1;border:1px solid #e8e8e8;padding:5px 12px;border-radius:20px;white-space:nowrap;flex:0 0 auto;">
+                    <sc-if value="{{ det.kSolid }}" hint-placeholder-val="{{ false }}"><span style="width:6px;height:6px;border-radius:50%;background:#1a1a1a;"></span></sc-if>
+                    <sc-if value="{{ det.kRing }}" hint-placeholder-val="{{ true }}"><span style="width:7px;height:7px;border-radius:50%;background:#fff;border:1.5px solid #1a1a1a;"></span></sc-if>
+                    <sc-if value="{{ det.kGrey }}" hint-placeholder-val="{{ false }}"><span style="width:6px;height:6px;border-radius:50%;background:#c4c4c4;"></span></sc-if>
+                    {{ det.status }}
+                  </span>
+                </div>
+
+                <!-- branch notice -->
+                <sc-if value="{{ det.branch }}" hint-placeholder-val="{{ false }}">
+                  <div style="margin-top:16px;border:1px solid #e8e8e8;background:#fbfbfb;border-radius:11px;padding:11px 14px;font-size:12px;color:#6b6b6b;line-height:1.5;">This requisition is <span style="color:#1a1a1a;font-weight:600;">{{ det.branchLabel }}</span> and is outside the standard pipeline. Re-open review to move it forward.</div>
+                </sc-if>
+
+                <!-- pipeline -->
+                <div style="border:1px solid #ededed;border-radius:13px;background:#fcfcfc;padding:15px 16px 13px;margin-top:18px;">
+                  <div style="font-size:10.5px;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;color:#9a9a9a;margin-bottom:13px;">Review pipeline</div>
+                  <div style="display:flex;align-items:flex-start;">
+                    <sc-for list="{{ det.steps }}" as="st" hint-placeholder-count="7">
+                      <div style="flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;">
+                        <div style="display:flex;align-items:center;width:100%;">
+                          <sc-if value="{{ st.isFirst }}" hint-placeholder-val="{{ true }}"><span style="flex:1;"></span></sc-if>
+                          <sc-if value="{{ st.notFirst }}" hint-placeholder-val="{{ false }}">
+                            <sc-if value="{{ st.leftFill }}" hint-placeholder-val="{{ false }}"><span style="flex:1;height:2px;background:#1a1a1a;"></span></sc-if>
+                            <sc-if value="{{ st.leftEmpty }}" hint-placeholder-val="{{ true }}"><span style="flex:1;height:2px;background:#e6e6e6;"></span></sc-if>
+                          </sc-if>
+                          <sc-if value="{{ st.done }}" hint-placeholder-val="{{ false }}"><span style="width:15px;height:15px;border-radius:50%;background:#1a1a1a;color:#fff;display:flex;align-items:center;justify-content:center;font-size:8px;flex:0 0 15px;">✓</span></sc-if>
+                          <sc-if value="{{ st.current }}" hint-placeholder-val="{{ false }}"><span style="width:15px;height:15px;border-radius:50%;background:#fff;border:2px solid #1a1a1a;display:flex;align-items:center;justify-content:center;flex:0 0 15px;"><span style="width:5px;height:5px;border-radius:50%;background:#1a1a1a;"></span></span></sc-if>
+                          <sc-if value="{{ st.future }}" hint-placeholder-val="{{ true }}"><span style="width:13px;height:13px;border-radius:50%;background:#fff;border:1.5px solid #dcdcdc;flex:0 0 13px;"></span></sc-if>
+                          <sc-if value="{{ st.isLast }}" hint-placeholder-val="{{ false }}"><span style="flex:1;"></span></sc-if>
+                          <sc-if value="{{ st.notLast }}" hint-placeholder-val="{{ true }}">
+                            <sc-if value="{{ st.rightFill }}" hint-placeholder-val="{{ false }}"><span style="flex:1;height:2px;background:#1a1a1a;"></span></sc-if>
+                            <sc-if value="{{ st.rightEmpty }}" hint-placeholder-val="{{ true }}"><span style="flex:1;height:2px;background:#e6e6e6;"></span></sc-if>
+                          </sc-if>
+                        </div>
+                        <sc-if value="{{ st.current }}" hint-placeholder-val="{{ false }}"><span style="font-size:9.5px;font-weight:600;color:#1a1a1a;text-align:center;margin-top:7px;line-height:1.25;">{{ st.label }}</span></sc-if>
+                        <sc-if value="{{ st.done }}" hint-placeholder-val="{{ false }}"><span style="font-size:9.5px;font-weight:500;color:#5c5c5c;text-align:center;margin-top:7px;line-height:1.25;">{{ st.label }}</span></sc-if>
+                        <sc-if value="{{ st.future }}" hint-placeholder-val="{{ true }}"><span style="font-size:9.5px;font-weight:450;color:#bdbdbd;text-align:center;margin-top:7px;line-height:1.25;">{{ st.label }}</span></sc-if>
+                      </div>
+                    </sc-for>
+                  </div>
+                </div>
+
+                <!-- control strip -->
+                <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;">
+                  <sc-for list="{{ det.controlTiles }}" as="t" hint-placeholder-count="5">
+                    <div style="flex:1 1 124px;min-width:124px;border:1px solid #ededed;border-radius:11px;background:#fff;padding:11px 12px;">
+                      <div style="display:flex;align-items:center;gap:6px;">
+                        <sc-if value="{{ t.tSolid }}" hint-placeholder-val="{{ false }}"><span style="width:7px;height:7px;border-radius:50%;background:#1a1a1a;flex:0 0 7px;"></span></sc-if>
+                        <sc-if value="{{ t.tRing }}" hint-placeholder-val="{{ false }}"><span style="width:8px;height:8px;border-radius:50%;background:#fff;border:1.5px solid #1a1a1a;flex:0 0 8px;"></span></sc-if>
+                        <sc-if value="{{ t.tGrey }}" hint-placeholder-val="{{ true }}"><span style="width:7px;height:7px;border-radius:50%;background:#c4c4c4;flex:0 0 7px;"></span></sc-if>
+                        <span style="font-size:10px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">{{ t.label }}</span>
+                      </div>
+                      <div style="font-size:13px;font-weight:600;margin-top:7px;line-height:1.2;letter-spacing:-0.01em;">{{ t.value }}</div>
+                    </div>
+                  </sc-for>
+                </div>
+
+                <!-- operational review -->
+                <div style="border:1px solid #ededed;border-radius:13px;background:#fff;padding:18px;margin-top:14px;">
+                  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:4px;">
+                    <span style="font-size:13px;font-weight:600;">Operational review</span>
+                    <span style="font-size:11px;color:#8a8a8a;"><span style="color:#1a1a1a;font-weight:600;">{{ det.checksDone }}</span> of 4 cleared</span>
+                  </div>
+                  <div style="font-size:11.5px;color:#9a9a9a;line-height:1.45;margin-bottom:8px;">All checks must be cleared by Banglalink before a campaign can be approved.</div>
+                  <div style="display:flex;flex-direction:column;">
+                    <sc-for list="{{ det.checks }}" as="c" hint-placeholder-count="4">
+                      <div style="display:flex;align-items:center;gap:11px;padding:9px 0;border-bottom:1px solid #f5f5f5;">
+                        <sc-if value="{{ c.manual }}" hint-placeholder-val="{{ false }}">
+                          <button onClick="{{ c.onToggle }}" style="border:none;background:transparent;padding:0;display:flex;flex:0 0 auto;">
+                            <sc-if value="{{ c.done }}" hint-placeholder-val="{{ false }}"><span style="width:17px;height:17px;border-radius:6px;background:#1a1a1a;color:#fff;display:flex;align-items:center;justify-content:center;font-size:10px;">✓</span></sc-if>
+                            <sc-if value="{{ c.notDone }}" hint-placeholder-val="{{ true }}"><span style="width:17px;height:17px;border-radius:6px;background:#fff;border:1.5px solid #d4d4d4;"></span></sc-if>
+                          </button>
+                        </sc-if>
+                        <sc-if value="{{ c.locked }}" hint-placeholder-val="{{ true }}">
+                          <sc-if value="{{ c.done }}" hint-placeholder-val="{{ false }}"><span style="width:17px;height:17px;border-radius:6px;background:#1a1a1a;color:#fff;display:flex;align-items:center;justify-content:center;font-size:10px;flex:0 0 auto;">✓</span></sc-if>
+                          <sc-if value="{{ c.notDone }}" hint-placeholder-val="{{ true }}"><span style="width:17px;height:17px;border-radius:6px;background:#f3f3f3;border:1.5px solid #e2e2e2;flex:0 0 auto;"></span></sc-if>
+                        </sc-if>
+                        <sc-if value="{{ c.done }}" hint-placeholder-val="{{ false }}"><span style="font-size:12.5px;color:#3a3a3a;flex:1;">{{ c.label }}</span></sc-if>
+                        <sc-if value="{{ c.notDone }}" hint-placeholder-val="{{ true }}"><span style="font-size:12.5px;color:#9a9a9a;flex:1;">{{ c.label }}</span></sc-if>
+                        <sc-if value="{{ c.locked }}" hint-placeholder-val="{{ true }}"><span style="font-size:9px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#bdbdbd;flex:0 0 auto;">Auto</span></sc-if>
+                      </div>
+                    </sc-for>
+                  </div>
+                  <div style="margin-top:14px;">
+                    <sc-if value="{{ det.apReview }}" hint-placeholder-val="{{ true }}">
+                      <div style="display:flex;flex-wrap:wrap;gap:9px;">
+                        <sc-if value="{{ det.approveReady }}" hint-placeholder-val="{{ false }}">
+                          <button onClick="{{ det.onApprove }}" style="border:none;background:#1a1a1a;color:#fff;font-size:12.5px;font-weight:550;padding:9px 18px;border-radius:9px;" style-hover="background:#000;">Approve campaign</button>
+                        </sc-if>
+                        <sc-if value="{{ det.approveBlocked }}" hint-placeholder-val="{{ true }}">
+                          <button disabled style="border:none;background:#ededed;color:#b0b0b0;font-size:12.5px;font-weight:550;padding:9px 18px;border-radius:9px;cursor:not-allowed;">Approve campaign</button>
+                        </sc-if>
+                        <button onClick="{{ det.onRequest }}" style="border:1px solid #d8d8d8;background:#fff;color:#1a1a1a;font-size:12.5px;font-weight:550;padding:8px 16px;border-radius:9px;" style-hover="background:#f7f7f7;border-color:#bdbdbd;">Request changes</button>
+                        <button onClick="{{ det.onReject }}" style="border:1px solid #d8d8d8;background:#fff;color:#1a1a1a;font-size:12.5px;font-weight:550;padding:8px 16px;border-radius:9px;" style-hover="background:#f7f7f7;border-color:#bdbdbd;">Reject</button>
+                      </div>
+                      <sc-if value="{{ det.approveBlocked }}" hint-placeholder-val="{{ true }}"><div style="font-size:10.5px;color:#b0b0b0;margin-top:9px;">Confirm inventory, pricing, creative and compliance to enable approval.</div></sc-if>
+                    </sc-if>
+                    <sc-if value="{{ det.apApproved }}" hint-placeholder-val="{{ false }}">
+                      <div style="display:flex;align-items:center;gap:11px;flex-wrap:wrap;">
+                        <span style="display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:550;color:#1a1a1a;"><span style="width:16px;height:16px;border-radius:50%;background:#1a1a1a;color:#fff;display:flex;align-items:center;justify-content:center;font-size:9px;">✓</span>Approved — operational checks cleared</span>
+                        <button onClick="{{ det.onRequest }}" style="border:1px solid #d8d8d8;background:#fff;color:#1a1a1a;font-size:12px;font-weight:550;padding:7px 13px;border-radius:8px;" style-hover="background:#f7f7f7;border-color:#bdbdbd;">Request changes</button>
+                      </div>
+                    </sc-if>
+                    <sc-if value="{{ det.apBranch }}" hint-placeholder-val="{{ false }}">
+                      <div style="display:flex;align-items:center;gap:11px;flex-wrap:wrap;">
+                        <span style="font-size:12.5px;color:#6b6b6b;">This requisition is <span style="color:#1a1a1a;font-weight:600;">{{ det.branchLabel }}</span>.</span>
+                        <button onClick="{{ det.onReopen }}" style="border:none;background:#1a1a1a;color:#fff;font-size:12px;font-weight:550;padding:8px 15px;border-radius:8px;" style-hover="background:#000;">Re-open review</button>
+                      </div>
+                    </sc-if>
+                  </div>
+                </div>
+
+                <!-- inventory & availability -->
+                <div style="border:1px solid #ededed;border-radius:13px;background:#fff;padding:18px;margin-top:14px;">
+                  <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+                    <span style="font-size:13px;font-weight:600;">Inventory &amp; availability</span>
+                    <span style="font-size:11px;color:#8a8a8a;"><span style="color:#1a1a1a;font-weight:600;">{{ det.invDone }}</span>/{{ det.invTotal }} confirmed</span>
+                  </div>
+                  <div style="display:flex;flex-direction:column;gap:8px;margin-top:13px;">
+                    <sc-for list="{{ det.invItems }}" as="inv" hint-placeholder-count="2">
+                      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid #ededed;border-radius:10px;background:#fff;padding:11px 13px;">
+                        <div style="min-width:0;">
+                          <div style="font-size:13px;font-weight:550;line-height:1.3;">{{ inv.name }}</div>
+                          <div style="display:inline-flex;align-items:center;gap:6px;margin-top:5px;">
+                            <sc-if value="{{ inv.availSolid }}" hint-placeholder-val="{{ true }}"><span style="width:6px;height:6px;border-radius:50%;background:#1a1a1a;flex:0 0 6px;"></span></sc-if>
+                            <sc-if value="{{ inv.availRing }}" hint-placeholder-val="{{ false }}"><span style="width:7px;height:7px;border-radius:50%;background:#fff;border:1.5px solid #1a1a1a;flex:0 0 7px;"></span></sc-if>
+                            <sc-if value="{{ inv.availGrey }}" hint-placeholder-val="{{ false }}"><span style="width:6px;height:6px;border-radius:50%;background:#c4c4c4;flex:0 0 6px;"></span></sc-if>
+                            <span style="font-size:11px;color:#8a8a8a;">{{ inv.availLabel }}</span>
+                          </div>
+                        </div>
+                        <sc-if value="{{ inv.off }}" hint-placeholder-val="{{ true }}">
+                          <button onClick="{{ inv.onConfirm }}" style="border:none;background:#1a1a1a;color:#fff;font-size:12px;font-weight:550;padding:7px 14px;border-radius:8px;flex:0 0 auto;" style-hover="background:#000;">Confirm</button>
+                        </sc-if>
+                        <sc-if value="{{ inv.confirmed }}" hint-placeholder-val="{{ false }}">
+                          <button onClick="{{ inv.onConfirm }}" style="border:1px solid #d8d8d8;background:#fff;color:#1a1a1a;font-size:12px;font-weight:550;padding:6px 12px;border-radius:8px;flex:0 0 auto;display:flex;align-items:center;gap:5px;" style-hover="background:#f7f7f7;border-color:#bdbdbd;">✓ Confirmed</button>
+                        </sc-if>
+                      </div>
+                    </sc-for>
+                  </div>
+                  <div style="font-size:10.5px;line-height:1.45;color:#aeaeae;margin-top:12px;">Banglalink confirms each placement against live inventory before approval.</div>
+                </div>
+
+                <!-- pricing confirmation -->
+                <div style="border:1px solid #ededed;border-radius:13px;background:#fff;padding:18px;margin-top:14px;">
+                  <span style="font-size:13px;font-weight:600;">Pricing confirmation</span>
+                  <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:13px;border:1px solid #ededed;border-radius:10px;background:#fbfbfb;padding:13px 14px;">
+                    <div style="min-width:0;">
+                      <div style="font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:0.04em;color:#9a9a9a;">Agency estimated budget</div>
+                      <div style="font-size:17px;font-weight:650;margin-top:4px;letter-spacing:-0.01em;line-height:1;">{{ det.budget }}</div>
+                    </div>
+                    <sc-if value="{{ det.pricePending }}" hint-placeholder-val="{{ true }}">
+                      <button onClick="{{ det.onTogglePrice }}" style="border:none;background:#1a1a1a;color:#fff;font-size:12px;font-weight:550;padding:8px 15px;border-radius:8px;flex:0 0 auto;" style-hover="background:#000;">Confirm pricing</button>
+                    </sc-if>
+                    <sc-if value="{{ det.priceConfirmed }}" hint-placeholder-val="{{ false }}">
+                      <div style="display:flex;align-items:center;gap:10px;flex:0 0 auto;">
+                        <span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:550;color:#1a1a1a;"><span style="width:6px;height:6px;border-radius:50%;background:#1a1a1a;"></span>Confirmed</span>
+                        <button onClick="{{ det.onTogglePrice }}" style="border:1px solid #d8d8d8;background:#fff;color:#5c5c5c;font-size:11.5px;font-weight:550;padding:6px 11px;border-radius:7px;" style-hover="color:#1a1a1a;border-color:#bdbdbd;">Revise</button>
+                      </div>
+                    </sc-if>
+                  </div>
+                  <div style="font-size:10.5px;line-height:1.45;color:#aeaeae;margin-top:12px;">Final pricing is confirmed by Banglalink against the rate card. The agency budget is indicative only.</div>
+                </div>
+
+                <!-- manual activation -->
+                <div style="border:1px solid #ededed;border-radius:13px;background:#fff;padding:18px;margin-top:14px;">
+                  <span style="font-size:13px;font-weight:600;">Manual activation</span>
+                  <sc-if value="{{ det.actLocked }}" hint-placeholder-val="{{ true }}">
+                    <div style="border:1px dashed #e2e2e2;border-radius:10px;background:#fcfcfc;padding:13px 14px;font-size:12px;color:#a3a3a3;line-height:1.5;margin-top:13px;">Activation unlocks once the campaign is approved and confirmed.</div>
+                  </sc-if>
+                  <sc-if value="{{ det.actReady }}" hint-placeholder-val="{{ false }}">
+                    <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;border:1px solid #ededed;border-radius:10px;background:#fbfbfb;padding:13px 14px;margin-top:13px;">
+                      <span style="font-size:12.5px;color:#5c5c5c;line-height:1.45;">Approved and confirmed. Take the campaign live when ready.</span>
+                      <button onClick="{{ det.onActivate }}" style="border:none;background:#1a1a1a;color:#fff;font-size:12.5px;font-weight:550;padding:9px 17px;border-radius:9px;flex:0 0 auto;" style-hover="background:#000;">Activate campaign</button>
+                    </div>
+                  </sc-if>
+                  <sc-if value="{{ det.actLive }}" hint-placeholder-val="{{ false }}">
+                    <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;border:1px solid #ededed;border-radius:10px;background:#fbfbfb;padding:13px 14px;margin-top:13px;">
+                      <span style="display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:550;color:#1a1a1a;"><span style="width:6px;height:6px;border-radius:50%;background:#1a1a1a;"></span>Campaign is live</span>
+                      <button onClick="{{ det.onComplete }}" style="border:1px solid #d8d8d8;background:#fff;color:#1a1a1a;font-size:12px;font-weight:550;padding:7px 14px;border-radius:8px;flex:0 0 auto;" style-hover="background:#f7f7f7;border-color:#bdbdbd;">Mark as completed</button>
+                    </div>
+                  </sc-if>
+                  <sc-if value="{{ det.actCompleted }}" hint-placeholder-val="{{ false }}">
+                    <div style="border:1px solid #ededed;border-radius:10px;background:#fbfbfb;padding:13px 14px;margin-top:13px;font-size:12.5px;font-weight:550;color:#1a1a1a;display:flex;align-items:center;gap:7px;"><span style="width:6px;height:6px;border-radius:50%;background:#1a1a1a;"></span>Campaign completed</div>
+                  </sc-if>
+                  <div style="font-size:10.5px;line-height:1.45;color:#aeaeae;margin-top:12px;">Banglalink activates campaigns manually after every confirmation is cleared.</div>
+                </div>
+
+                <!-- reporting source -->
+                <div style="border:1px solid #ededed;border-radius:13px;background:#fff;padding:18px;margin-top:14px;">
+                  <span style="font-size:13px;font-weight:600;">Reporting source</span>
+                  <sc-if value="{{ det.rpLocked }}" hint-placeholder-val="{{ true }}">
+                    <div style="border:1px dashed #e2e2e2;border-radius:10px;background:#fcfcfc;padding:13px 14px;font-size:12px;color:#a3a3a3;line-height:1.5;margin-top:13px;">Reporting connects once the campaign is live.</div>
+                  </sc-if>
+                  <sc-if value="{{ det.rpDisconnected }}" hint-placeholder-val="{{ false }}">
+                    <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;border:1px solid #ededed;border-radius:10px;background:#fbfbfb;padding:13px 14px;margin-top:13px;">
+                      <span style="font-size:12.5px;color:#5c5c5c;">No reporting source connected.</span>
+                      <button onClick="{{ det.onConnect }}" style="border:none;background:#1a1a1a;color:#fff;font-size:12px;font-weight:550;padding:8px 15px;border-radius:8px;flex:0 0 auto;" style-hover="background:#000;">Connect CSV source</button>
+                    </div>
+                  </sc-if>
+                  <sc-if value="{{ det.rpConnected }}" hint-placeholder-val="{{ false }}">
+                    <div style="border:1px solid #ededed;border-radius:10px;background:#fbfbfb;padding:13px 14px;margin-top:13px;">
+                      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+                        <span style="display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:550;color:#1a1a1a;"><span style="width:6px;height:6px;border-radius:50%;background:#1a1a1a;"></span>CSV source connected</span>
+                        <div style="display:flex;gap:8px;flex:0 0 auto;">
+                          <sc-if value="{{ det.canGenerate }}" hint-placeholder-val="{{ false }}"><button onClick="{{ det.onGenerate }}" style="border:none;background:#1a1a1a;color:#fff;font-size:12px;font-weight:550;padding:7px 13px;border-radius:8px;" style-hover="background:#000;">Generate report</button></sc-if>
+                          <sc-if value="{{ det.genLocked }}" hint-placeholder-val="{{ true }}"><button disabled style="border:none;background:#ededed;color:#b0b0b0;font-size:12px;font-weight:550;padding:7px 13px;border-radius:8px;cursor:not-allowed;">Generate report</button></sc-if>
+                          <button onClick="{{ det.onDisconnect }}" style="border:1px solid #d8d8d8;background:#fff;color:#5c5c5c;font-size:11.5px;font-weight:550;padding:6px 11px;border-radius:7px;" style-hover="color:#1a1a1a;border-color:#bdbdbd;">Disconnect</button>
+                        </div>
+                      </div>
+                      <sc-if value="{{ det.genLocked }}" hint-placeholder-val="{{ true }}"><div style="font-size:10.5px;color:#b0b0b0;margin-top:9px;">Report can be generated once the campaign is marked completed.</div></sc-if>
+                    </div>
+                  </sc-if>
+                  <sc-if value="{{ det.rpReady }}" hint-placeholder-val="{{ false }}">
+                    <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;border:1px solid #ededed;border-radius:10px;background:#fbfbfb;padding:13px 14px;margin-top:13px;">
+                      <span style="display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:550;color:#1a1a1a;"><span style="width:16px;height:16px;border-radius:50%;background:#1a1a1a;color:#fff;display:flex;align-items:center;justify-content:center;font-size:9px;">✓</span>Report data ready</span>
+                      <button onClick="{{ det.onViewReport }}" style="border:1px solid #d8d8d8;background:#fff;color:#1a1a1a;font-size:12px;font-weight:550;padding:7px 14px;border-radius:8px;flex:0 0 auto;" style-hover="background:#f7f7f7;border-color:#bdbdbd;">View report</button>
+                    </div>
+                  </sc-if>
+                  <div style="font-size:10.5px;line-height:1.45;color:#aeaeae;margin-top:12px;">Performance reporting is generated from confirmed CSV data sources.</div>
+                </div>
+
+                <!-- details grid -->
+                <div style="border-top:1px solid #ededed;margin-top:24px;padding-top:20px;">
+                  <div style="font-size:11px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;margin-bottom:12px;">Requisition details</div>
+                  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;">
+                    <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:12.5px;border-bottom:1px solid #f3f3f3;padding-bottom:10px;"><span style="color:#9a9a9a;">Brand</span><span style="text-align:right;font-weight:500;">{{ det.brand }}</span></div>
+                    <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:12.5px;border-bottom:1px solid #f3f3f3;padding-bottom:10px;"><span style="color:#9a9a9a;">Agency</span><span style="text-align:right;font-weight:500;">{{ det.agency }}</span></div>
+                    <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:12.5px;border-bottom:1px solid #f3f3f3;padding-bottom:10px;"><span style="color:#9a9a9a;">Objective</span><span style="text-align:right;font-weight:500;">{{ det.objective }}</span></div>
+                    <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:12.5px;border-bottom:1px solid #f3f3f3;padding-bottom:10px;"><span style="color:#9a9a9a;">Est. budget</span><span style="text-align:right;font-weight:500;">{{ det.budget }}</span></div>
+                    <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:12.5px;"><span style="color:#9a9a9a;flex:0 0 auto;">Flight</span><span style="text-align:right;font-weight:500;">{{ det.dates }}</span></div>
+                  </div>
+                </div>
+
+                <!-- audience & context -->
+                <sc-if value="{{ det.hasPrefs }}" hint-placeholder-val="{{ false }}">
+                  <div style="border-top:1px solid #ededed;margin-top:20px;padding-top:20px;">
+                    <div style="font-size:11px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;margin-bottom:12px;">Audience &amp; context preferences</div>
+                    <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                      <sc-for list="{{ det.prefs }}" as="p" hint-placeholder-count="4">
+                        <span style="font-size:11.5px;color:#5c5c5c;background:#f1f1f1;border:1px solid #e8e8e8;padding:4px 11px;border-radius:20px;">{{ p }}</span>
+                      </sc-for>
+                    </div>
+                    <div style="font-size:10.5px;line-height:1.45;color:#aeaeae;margin-top:10px;">Planning preferences — not guaranteed automated targeting. Confirm during review.</div>
+                  </div>
+                </sc-if>
+
+                <!-- agency notes -->
+                <div style="border-top:1px solid #ededed;margin-top:20px;padding-top:20px;display:flex;flex-direction:column;gap:16px;">
+                  <div>
+                    <div style="font-size:11px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;margin-bottom:7px;">Creative notes from agency</div>
+                    <div style="font-size:12.5px;color:#5c5c5c;line-height:1.55;">{{ det.creativeNotes }}</div>
+                  </div>
+                  <div>
+                    <div style="font-size:11px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;margin-bottom:7px;">Notes for Banglalink</div>
+                    <div style="font-size:12.5px;color:#5c5c5c;line-height:1.55;">{{ det.bnotes }}</div>
+                  </div>
+                </div>
+
+                <!-- internal review notes -->
+                <div style="border-top:1px solid #ededed;margin-top:20px;padding-top:20px;">
+                  <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;">
+                    <span style="font-size:11px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;">Internal review notes</span>
+                    <span style="font-size:9.5px;font-weight:600;letter-spacing:0.03em;text-transform:uppercase;color:#9a9a9a;background:#f2f2f2;padding:2px 7px;border-radius:5px;">Banglalink only</span>
+                  </div>
+                  <textarea value="{{ det.internalNotes }}" onInput="{{ det.onInternal }}" placeholder="Availability checks, pricing confirmation, ops coordination — visible to Banglalink reviewers only." rows="3" style="width:100%;border:1px solid #e0e0e0;border-radius:9px;padding:10px 12px;font-size:12.5px;color:#1a1a1a;background:#fff;font-family:inherit;outline:none;resize:vertical;line-height:1.5;" style-focus="border-color:#1a1a1a;"></textarea>
+                </div>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{ noDet }}" hint-placeholder-val="{{ false }}">
+              <div style="height:100%;display:flex;align-items:center;justify-content:center;padding:24px;">
+                <div style="text-align:center;max-width:300px;color:#a3a3a3;font-size:13px;line-height:1.5;">Select a requisition from the list to review its details.</div>
+              </div>
+            </sc-if>
+          </div>
+        </div>
+      </sc-if>
+    </sc-if>
+
+    <!-- ===== CAMPAIGN REPORT ===== -->
+    <sc-if value="{{ isReport }}" hint-placeholder-val="{{ false }}">
+      <div style="flex:1;display:flex;min-height:0;">
+
+        <!-- LEFT: campaign list -->
+        <div style="width:272px;flex:0 0 272px;border-right:1px solid #ededed;background:#fcfcfc;display:flex;flex-direction:column;min-height:0;">
+          <div style="padding:18px 18px 14px;border-bottom:1px solid #ededed;">
+            <div style="font-size:13.5px;font-weight:600;">Campaign Reports</div>
+            <div style="font-size:11.5px;color:#9a9a9a;margin-top:4px;">Completed campaigns with confirmed data</div>
+          </div>
+          <div style="flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px;min-height:0;">
+            <sc-if value="{{ hasReportCampaigns }}" hint-placeholder-val="{{ true }}">
+              <sc-for list="{{ reportCampaigns }}" as="rc" hint-placeholder-count="2">
+                <button onClick="{{ rc.onSelect }}" style="text-align:left;border:1px solid #ededed;border-radius:11px;background:{{ rc.bg }};padding:12px 13px;display:flex;flex-direction:column;gap:6px;width:100%;" style-hover="border-color:#d8d8d8;">
+                  <div style="font-size:13px;font-weight:600;line-height:1.25;">{{ rc.campaign }}</div>
+                  <div style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10.5px;color:#a0a0a0;">{{ rc.id }}</div>
+                  <div style="font-size:11px;color:#8a8a8a;">{{ rc.brand }} · {{ rc.agency }}</div>
+                  <div style="font-size:11px;color:#9a9a9a;">{{ rc.dates }}</div>
+                </button>
+              </sc-for>
+            </sc-if>
+            <sc-if value="{{ noReportCampaigns }}" hint-placeholder-val="{{ false }}">
+              <div style="border:1px dashed #e2e2e2;border-radius:10px;padding:24px 16px;text-align:center;font-size:12px;color:#a3a3a3;line-height:1.55;margin-top:4px;">No completed campaigns with report data yet. Reports are generated from the Approval Console after campaign completion.</div>
+            </sc-if>
+          </div>
+        </div>
+
+        <!-- MAIN: report detail -->
+        <div style="flex:1;overflow-y:auto;background:#fff;min-width:0;">
+          <sc-if value="{{ hasRpt }}" hint-placeholder-val="{{ true }}">
+            <div style="max-width:800px;padding:24px 30px 64px;">
+
+              <!-- header -->
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px;">
+                <div style="min-width:0;">
+                  <div style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;color:#9a9a9a;">{{ rpt.id }}</div>
+                  <div style="font-size:21px;font-weight:650;letter-spacing:-0.02em;line-height:1.2;margin-top:4px;">{{ rpt.campaign }}</div>
+                  <div style="font-size:13px;color:#8a8a8a;margin-top:5px;">{{ rpt.brand }} · {{ rpt.agency }} · {{ rpt.objective }}</div>
+                </div>
+                <span style="display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:550;color:#3a3a3a;background:#f1f1f1;border:1px solid #e8e8e8;padding:5px 12px;border-radius:20px;white-space:nowrap;flex:0 0 auto;"><span style="width:6px;height:6px;border-radius:50%;background:#1a1a1a;"></span>Report Ready</span>
+              </div>
+
+              <!-- export actions -->
+              <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px;">
+                <button onClick="{{ rpt.onExportPdf }}" style="border:none;background:#1a1a1a;color:#fff;font-size:12px;font-weight:550;padding:8px 15px;border-radius:8px;display:inline-flex;align-items:center;gap:6px;" style-hover="background:#000;"><span style="font-size:10px;opacity:0.75;">&#8595;</span> Export PDF</button>
+                <button onClick="{{ rpt.onDownloadCsv }}" style="border:1px solid #d8d8d8;background:#fff;color:#1a1a1a;font-size:12px;font-weight:550;padding:7px 14px;border-radius:8px;" style-hover="background:#f7f7f7;border-color:#bdbdbd;">Download CSV</button>
+                <button onClick="{{ rpt.onShare }}" style="border:1px solid #d8d8d8;background:#fff;color:#1a1a1a;font-size:12px;font-weight:550;padding:7px 14px;border-radius:8px;" style-hover="background:#f7f7f7;border-color:#bdbdbd;">Share Report</button>
+                <sc-if value="{{ rpt.hasFeedback }}" hint-placeholder-val="{{ false }}"><span style="font-size:11.5px;color:#5c5c5c;display:inline-flex;align-items:center;gap:6px;"><span style="width:5px;height:5px;border-radius:50%;background:#1a1a1a;flex:0 0 5px;"></span>{{ rpt.feedbackMsg }}</span></sc-if>
+              </div>
+
+              <!-- delivery verdict -->
+              <div style="margin-top:16px;border:1px solid #e0e0e0;border-left:3px solid #1a1a1a;border-radius:11px;background:#fbfbfb;padding:16px 18px;display:flex;align-items:flex-start;gap:14px;">
+                <div style="width:28px;height:28px;border-radius:50%;background:#1a1a1a;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;flex:0 0 28px;">&#10003;</div>
+                <div style="min-width:0;">
+                  <div style="font-size:15px;font-weight:650;letter-spacing:-0.01em;line-height:1.2;">{{ rpt.verdictLabel }}</div>
+                  <div style="font-size:12.5px;color:#5c5c5c;margin-top:5px;line-height:1.5;">{{ rpt.verdictSub }}</div>
+                  <div style="font-size:11px;color:#9a9a9a;margin-top:8px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+                    <span>Verified by <span style="color:#3a3a3a;font-weight:550;">{{ rpt.confirmedBy }}</span></span>
+                    <span style="width:1px;height:10px;background:#dcdcdc;flex:0 0 1px;"></span>
+                    <span>{{ rpt.generatedDate }}</span>
+                    <span style="width:1px;height:10px;background:#dcdcdc;flex:0 0 1px;"></span>
+                    <span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10.5px;">{{ rpt.csvFile }}</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- hero metrics -->
+              <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px;">
+                <sc-for list="{{ rpt.heroMetrics }}" as="h" hint-placeholder-count="3">
+                  <div style="border:1px solid #ededed;border-radius:13px;background:#fff;padding:20px 18px;">
+                    <div style="font-size:10px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;">{{ h.label }}</div>
+                    <div style="font-size:30px;font-weight:700;letter-spacing:-0.03em;margin-top:10px;line-height:1;">{{ h.value }}</div>
+                    <div style="font-size:10.5px;color:#aeaeae;margin-top:6px;">{{ h.sub }}</div>
+                  </div>
+                </sc-for>
+              </div>
+
+              <!-- secondary metrics strip -->
+              <div style="display:flex;border:1px solid #ededed;border-radius:12px;background:#fff;overflow:hidden;margin-top:10px;">
+                <sc-for list="{{ rpt.secondaryMetrics }}" as="s" hint-placeholder-count="3">
+                  <div style="flex:1;padding:14px 16px;border-right:1px solid #ededed;">
+                    <div style="font-size:16px;font-weight:650;letter-spacing:-0.02em;line-height:1;">{{ s.value }}</div>
+                    <div style="font-size:10.5px;color:#9a9a9a;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">{{ s.label }}</div>
+                  </div>
+                </sc-for>
+              </div>
+
+              <!-- placement performance -->
+              <div style="border:1px solid #ededed;border-radius:13px;background:#fff;padding:18px;margin-top:18px;">
+                <div style="font-size:13px;font-weight:600;margin-bottom:14px;">Placement performance</div>
+                <div style="display:grid;grid-template-columns:minmax(0,1fr) 108px 90px 88px;gap:8px;padding-bottom:9px;border-bottom:1px solid #f0f0f0;margin-bottom:2px;">
+                  <span style="font-size:10px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;">Placement</span>
+                  <span style="font-size:10px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;">Delivered</span>
+                  <span style="font-size:10px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;">Fill rate</span>
+                  <span style="font-size:10px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;text-align:right;">Unit</span>
+                </div>
+                <sc-for list="{{ rpt.placements }}" as="pl" hint-placeholder-count="2">
+                  <div style="display:grid;grid-template-columns:minmax(0,1fr) 108px 90px 88px;gap:8px;padding:12px 0;border-bottom:1px solid #f7f7f7;align-items:start;">
+                    <div style="min-width:0;">
+                      <div style="font-size:13px;font-weight:550;line-height:1.3;">{{ pl.name }}</div>
+                      <div style="font-size:11px;color:#9a9a9a;margin-top:4px;line-height:1.4;">{{ pl.notes }}</div>
+                    </div>
+                    <div style="font-size:13px;font-weight:600;padding-top:1px;">{{ pl.delivered }}</div>
+                    <div style="padding-top:5px;">
+                      <div style="display:flex;align-items:center;gap:6px;">
+                        <div style="flex:1;height:4px;background:#f0f0f0;border-radius:3px;overflow:hidden;">
+                          <sc-if value="{{ pl.fillSolid }}" hint-placeholder-val="{{ true }}"><div style="height:100%;background:#1a1a1a;border-radius:3px;width:{{ pl.fillPct }}%;"></div></sc-if>
+                          <sc-if value="{{ pl.fillRing }}" hint-placeholder-val="{{ false }}"><div style="height:100%;background:#6a6a6a;border-radius:3px;width:{{ pl.fillPct }}%;"></div></sc-if>
+                          <sc-if value="{{ pl.fillGrey }}" hint-placeholder-val="{{ false }}"><div style="height:100%;background:#c4c4c4;border-radius:3px;width:{{ pl.fillPct }}%;"></div></sc-if>
+                        </div>
+                        <span style="font-size:11px;font-weight:600;color:#3a3a3a;white-space:nowrap;">{{ pl.fillStr }}</span>
+                      </div>
+                    </div>
+                    <div style="font-size:11.5px;color:#8a8a8a;text-align:right;padding-top:2px;">{{ pl.unit }}</div>
+                  </div>
+                </sc-for>
+                <div style="font-size:10.5px;color:#aeaeae;margin-top:11px;">Fill rate = delivered vs. contracted. Source: confirmed CSV.</div>
+              </div>
+
+              <!-- requested vs delivered -->
+              <div style="border:1px solid #ededed;border-radius:13px;background:#fff;padding:18px;margin-top:14px;">
+                <div style="font-size:13px;font-weight:600;margin-bottom:14px;">Audience: Requested vs. Delivered</div>
+                <div style="display:grid;grid-template-columns:1fr 1fr;border:1px solid #ededed;border-radius:10px;overflow:hidden;">
+                  <div style="padding:14px 16px;border-right:1px solid #ededed;">
+                    <div style="font-size:10px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;margin-bottom:10px;">Agency requested</div>
+                    <div style="display:flex;flex-direction:column;gap:8px;">
+                      <sc-for list="{{ rpt.requestedAudience }}" as="req" hint-placeholder-count="4">
+                        <div style="display:flex;align-items:center;gap:8px;font-size:12px;color:#3a3a3a;"><span style="width:5px;height:5px;border-radius:50%;background:#c4c4c4;flex:0 0 5px;"></span>{{ req.label }}</div>
+                      </sc-for>
+                    </div>
+                  </div>
+                  <div style="padding:14px 16px;">
+                    <div style="font-size:10px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;margin-bottom:10px;">Delivered breakdown</div>
+                    <div style="display:flex;flex-direction:column;gap:9px;">
+                      <sc-for list="{{ rpt.audienceSplit }}" as="a" hint-placeholder-count="3">
+                        <div>
+                          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px;">
+                            <span style="font-size:11.5px;color:#3a3a3a;font-weight:500;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">{{ a.label }}</span>
+                            <span style="font-size:12px;font-weight:650;color:#1a1a1a;flex:0 0 auto;">{{ a.pct }}%</span>
+                          </div>
+                          <div style="height:4px;background:#f0f0f0;border-radius:3px;overflow:hidden;"><div style="height:100%;background:#1a1a1a;border-radius:3px;width:{{ a.pct }}%;"></div></div>
+                        </div>
+                      </sc-for>
+                    </div>
+                  </div>
+                </div>
+                <div style="font-size:10.5px;color:#aeaeae;margin-top:10px;line-height:1.5;">Requested = planning preferences from requisition. Delivered = confirmed from CSV data sources.</div>
+              </div>
+
+              <!-- match moment -->
+              <div style="border:1px solid #ededed;border-radius:13px;background:#fff;padding:18px;margin-top:14px;">
+                <div style="font-size:13px;font-weight:600;margin-bottom:14px;">Match moment delivery</div>
+                <div style="display:flex;flex-direction:column;gap:10px;">
+                  <sc-for list="{{ rpt.momentSplit }}" as="mm" hint-placeholder-count="4">
+                    <div style="display:flex;align-items:center;gap:12px;">
+                      <div style="width:128px;flex:0 0 128px;font-size:12.5px;color:#3a3a3a;font-weight:500;">{{ mm.label }}</div>
+                      <div style="flex:1;height:5px;background:#f0f0f0;border-radius:4px;overflow:hidden;"><div style="height:100%;background:#1a1a1a;border-radius:4px;width:{{ mm.pct }}%;"></div></div>
+                      <div style="width:36px;text-align:right;font-size:12px;font-weight:650;color:#1a1a1a;flex:0 0 36px;">{{ mm.pct }}%</div>
+                    </div>
+                  </sc-for>
+                </div>
+                <div style="font-size:10px;color:#aeaeae;margin-top:12px;line-height:1.5;">Share of impressions by match moment window.</div>
+              </div>
+
+              <!-- brand lift -->
+              <sc-if value="{{ rpt.hasBrandLift }}" hint-placeholder-val="{{ true }}">
+                <div style="border:1px solid #ededed;border-radius:13px;background:#fff;padding:18px;margin-top:14px;">
+                  <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;">
+                    <span style="font-size:13px;font-weight:600;">Brand lift results</span>
+                    <span style="font-size:9.5px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;background:#f2f2f2;padding:2px 8px;border-radius:5px;">Post-flight survey</span>
+                  </div>
+                  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;">
+                    <sc-for list="{{ rpt.brandLift }}" as="bl" hint-placeholder-count="3">
+                      <div style="border:1px solid #ededed;border-radius:11px;background:#fcfcfc;padding:14px 15px;">
+                        <div style="font-size:10px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;">{{ bl.label }}</div>
+                        <div style="font-size:22px;font-weight:700;letter-spacing:-0.02em;margin-top:8px;line-height:1;">{{ bl.lift }}</div>
+                        <div style="display:flex;align-items:center;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid #f0f0f0;flex-wrap:wrap;">
+                          <span style="font-size:10.5px;color:#aeaeae;">Control <span style="color:#5c5c5c;font-weight:500;">{{ bl.base }}</span></span>
+                          <span style="font-size:9px;color:#d0d0d0;">→</span>
+                          <span style="font-size:10.5px;color:#aeaeae;">Exposed <span style="color:#1a1a1a;font-weight:600;">{{ bl.exposed }}</span></span>
+                        </div>
+                      </div>
+                    </sc-for>
+                  </div>
+                  <div style="font-size:10.5px;color:#aeaeae;margin-top:12px;">Lift = exposed group minus control group. Panel survey n=8,200. Banglalink confirmed.</div>
+                </div>
+              </sc-if>
+
+              <!-- delivery notes / ops stamp -->
+              <div style="border:1px solid #ededed;border-radius:13px;background:#fff;padding:18px;margin-top:14px;">
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;">
+                  <span style="font-size:13px;font-weight:600;">Delivery notes</span>
+                  <span style="display:inline-flex;align-items:center;gap:6px;font-size:9.5px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#5c5c5c;background:#f2f2f2;border:1px solid #e8e8e8;padding:3px 9px;border-radius:5px;"><span style="width:5px;height:5px;border-radius:50%;background:#1a1a1a;"></span>Banglalink Ops · Verified</span>
+                </div>
+                <div style="font-size:12.5px;color:#5c5c5c;line-height:1.6;">{{ rpt.opsNotes }}</div>
+                <div style="display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:14px;padding-top:14px;border-top:1px solid #f0f0f0;">
+                  <span style="font-size:11px;color:#9a9a9a;">Generated <span style="color:#3a3a3a;font-weight:500;">{{ rpt.generatedDate }}</span></span>
+                  <span style="width:1px;height:10px;background:#e0e0e0;flex:0 0 1px;"></span>
+                  <span style="font-size:11px;color:#9a9a9a;">Confirmed by <span style="color:#3a3a3a;font-weight:500;">{{ rpt.confirmedBy }}</span></span>
+                  <span style="width:1px;height:10px;background:#e0e0e0;flex:0 0 1px;"></span>
+                  <span style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10.5px;color:#9a9a9a;">{{ rpt.csvFile }}</span>
+                </div>
+              </div>
+
+              <!-- requisition meta -->
+              <div style="border-top:1px solid #ededed;margin-top:24px;padding-top:20px;">
+                <div style="font-size:11px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:#9a9a9a;margin-bottom:12px;">Requisition details</div>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;">
+                  <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:12.5px;border-bottom:1px solid #f3f3f3;padding-bottom:10px;"><span style="color:#9a9a9a;">Brand</span><span style="text-align:right;font-weight:500;">{{ rpt.brand }}</span></div>
+                  <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:12.5px;border-bottom:1px solid #f3f3f3;padding-bottom:10px;"><span style="color:#9a9a9a;">Agency</span><span style="text-align:right;font-weight:500;">{{ rpt.agency }}</span></div>
+                  <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:12.5px;border-bottom:1px solid #f3f3f3;padding-bottom:10px;"><span style="color:#9a9a9a;">Objective</span><span style="text-align:right;font-weight:500;">{{ rpt.objective }}</span></div>
+                  <div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:12.5px;"><span style="color:#9a9a9a;">Est. budget</span><span style="text-align:right;font-weight:500;">{{ rpt.budget }}</span></div>
+                </div>
+              </div>
+            </div>
+          </sc-if>
+
+          <sc-if value="{{ noRpt }}" hint-placeholder-val="{{ false }}">
+            <div style="height:100%;display:flex;align-items:center;justify-content:center;padding:24px;">
+              <div style="text-align:center;max-width:300px;color:#a3a3a3;font-size:13px;line-height:1.5;">Select a campaign from the list to view its performance report.</div>
+            </div>
+          </sc-if>
+        </div>
+      </div>
+    </sc-if>
+
+    <!-- ===== STUB FOR OTHER SCREENS ===== -->
+    <sc-if value="{{ isStub }}" hint-placeholder-val="{{ false }}">
+      <div style="flex:1;display:flex;align-items:center;justify-content:center;background:#fcfcfc;">
+        <div style="text-align:center;max-width:380px;">
+          <div style="width:44px;height:44px;border-radius:12px;background:#ededed;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;color:#9a9a9a;font-size:18px;">→</div>
+          <div style="font-size:16px;font-weight:600;">{{ screenTitle }}</div>
+          <div style="font-size:13px;color:#8a8a8a;line-height:1.5;margin-top:8px;">This screen is part of the full prototype and will be built next. The Inventory Planner is ready to explore.</div>
+          <button onClick="{{ goInventory }}" style="margin-top:18px;border:1px solid #d4d4d4;background:#fff;color:#1a1a1a;font-size:12.5px;font-weight:550;padding:8px 16px;border-radius:9px;">Back to Inventory Planner</button>
+        </div>
+      </div>
+    </sc-if>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = {
+    role: 'agency',
+    nav: 'inventory',
+    reportFeedback: null,
+    filters: { objective:{}, platform:{}, type:{}, matchContext:{}, matchMoment:{}, audience:{} },
+    basket: [],
+    plan: {},
+    form: { campaignName:'', brand:'', agency:'', objective:'', flightStart:'', flightEnd:'', budget:'', landingUrl:'', creativeNotes:'', bnotes:'' },
+    requisitions: [
+      { id:'REQ-2026-0146', campaign:'Mobile Awareness Burst', brand:'Trendz Retail', agency:'Bitopi', objective:'Awareness', inventory:['Toffee Splash Banner'], prefs:['Football Viewers','Group Stage','Dhaka','Mobile App'], flightStart:'2026-06-13', flightEnd:'2026-07-05', budget:'BDT 38,00,000', creativeNotes:'', bnotes:'Open to flexible dates within the group stage.', internalNotes:'', status:'Submitted' },
+      { id:'REQ-2026-0142', campaign:'Splash Takeover — Group Stage', brand:'Pulse Energy', agency:'Asiatic JWT', objective:'Awareness', inventory:['Toffee Splash Banner','Toffee Masthead Banner'], prefs:['Football Viewers','Premium Matches','Dhaka','Mobile App'], flightStart:'2026-06-11', flightEnd:'2026-06-30', budget:'BDT 60,00,000', creativeNotes:'Two splash variants, swap weekly.', bnotes:'Need confirmed roadblock dates by 1 Jun.', internalNotes:'', status:'Under Review' },
+      { id:'REQ-2026-0143', campaign:'Half-time Reach Push', brand:'Kazi Foods', agency:'Grey Dhaka', objective:'Consideration', inventory:['Toffee Pre-roll','Commercial Minutes'], prefs:['Sports Viewers','Half-time','Chattogram','Connected TV'], flightStart:'2026-06-11', flightEnd:'2026-07-19', budget:'BDT 1,20,00,000', creativeNotes:'10s cutdowns provided for all moments.', bnotes:'', internalNotes:'Inventory availability confirmed with ops.', status:'Confirmed' },
+      { id:'REQ-2026-0144', campaign:'Final Sponsorship', brand:'Meridian Bank', agency:'Mediacom', objective:'Awareness', inventory:['Entertainment / Merchandise Sponsorship','Toffee Masthead Banner'], prefs:['Football Viewers','Final','Banglalink Users'], flightStart:'2026-07-01', flightEnd:'2026-07-19', budget:'BDT 2,40,00,000', creativeNotes:'Sponsor bumpers plus masthead.', bnotes:'Premium association only.', internalNotes:'Live since 1 Jul. Monitoring delivery daily.', status:'Live' },
+      { id:'REQ-2026-0140', campaign:'Brand Lift Pilot', brand:'Radhuni', agency:'Adcomm', objective:'Brand Lift', inventory:['Toffee Pre-roll','Brand Lift Survey'], prefs:['Heavy Toffee Users','Sylhet','Mobile App'], flightStart:'2026-06-11', flightEnd:'2026-06-25', budget:'BDT 45,00,000', creativeNotes:'Single pre-roll creative.', bnotes:'', internalNotes:'Completed. Brand lift report generated.', status:'Report Ready' }
+    ],
+    selectedReq: 'REQ-2026-0146',
+    submitted: false,
+    lastReqId: '',
+    ops: {
+      'REQ-2026-0142': { invConfirmed:{ 'Toffee Splash Banner':true }, pricingConfirmed:false, creativeReviewed:true, complianceCleared:false, reportSource:'none' },
+      'REQ-2026-0143': { invConfirmed:{ 'Toffee Pre-roll':true, 'Commercial Minutes':true }, pricingConfirmed:true, creativeReviewed:true, complianceCleared:true, reportSource:'none' },
+      'REQ-2026-0144': { invConfirmed:{ 'Entertainment / Merchandise Sponsorship':true, 'Toffee Masthead Banner':true }, pricingConfirmed:true, creativeReviewed:true, complianceCleared:true, reportSource:'connected' },
+      'REQ-2026-0140': { invConfirmed:{ 'Toffee Pre-roll':true, 'Brand Lift Survey':true }, pricingConfirmed:true, creativeReviewed:true, complianceCleared:true, reportSource:'ready' }
+    },
+    selectedReport: 'REQ-2026-0140',
+    reportData: {
+      'REQ-2026-0140': {
+        metrics: [
+          { label:'Total Impressions', value:'4,82,300', sub:'pre-roll served' },
+          { label:'Completed Views', value:'3,41,200', sub:'71% completion rate' },
+          { label:'Confirmed Spend', value:'BDT 44,20,000', sub:'vs. BDT 45,00,000 est.' },
+          { label:'Click-through Rate', value:'0.8%', sub:'off pre-roll' },
+          { label:'Avg. Fill Rate', value:'91%', sub:'across placements' },
+          { label:'Flight Days', value:'15', sub:'11 Jun – 25 Jun 2026' }
+        ],
+        placements: [
+          { name:'Toffee Pre-roll', delivered:'3,41,200', unit:'completed views', fillPct:94, notes:'Delivered across group stage. Non-skippable 10s. All contracted dates met.' },
+          { name:'Brand Lift Survey', delivered:'8,200', unit:'survey responses', fillPct:87, notes:'Post-flight panel. 15pt uplift in brand awareness vs. control group.' }
+        ],
+        audienceSplit: [
+          { label:'Heavy Toffee Users', pct:68 },
+          { label:'Football Viewers', pct:24 },
+          { label:'Other', pct:8 }
+        ],
+        momentSplit: [
+          { label:'Pre-match', pct:31 },
+          { label:'Mid-content', pct:27 },
+          { label:'Half-time', pct:24 },
+          { label:'Match-end', pct:18 }
+        ],
+        brandLift: [
+          { label:'Brand Awareness', lift:'+15 pts', base:'38%', exposed:'53%' },
+          { label:'Consideration', lift:'+8 pts', base:'22%', exposed:'30%' },
+          { label:'Ad Recall', lift:'+22 pts', base:'14%', exposed:'36%' }
+        ],
+        verdict: { label:'Campaign Delivered', sub:'All contracted placements met or exceeded delivery targets.' },
+        avgFillRate: '91%',
+        hasBrandLift: true,
+        opsNotes: 'Delivery confirmed from CSV export dated 26 Jun 2026. All placements met contracted minimums. Brand lift data from post-flight panel survey (n=8,200). Report generated and verified by Banglalink Ops Team.',
+        generatedDate: '27 Jun 2026',
+        confirmedBy: 'Banglalink Ops Team',
+        csvFile: 'radhuni_brandlift_pilot_delivery.csv'
+      }
+    }
+  };
+
+  get DATA() {
+    return [
+      { id:'splash', name:'Toffee Splash Banner', objective:'Awareness & TOMA', objectives:['Awareness'], platforms:['Mobile App','Web'], type:'Splash', previewLabel:'SPLASH · 1080×1920', buyingModel:'Daily roadblock', avail:'limited',
+        description:'First-impression full-screen takeover shown on Toffee app open.',
+        plans:[{label:'High-Reach',amount:'BDT 2 lac',unit:'/ day',sub:'Minimum 20 days'},{label:'Full Tournament',amount:'BDT 1 lac',unit:'/ day',sub:'39-day presence'}] },
+      { id:'masthead', name:'Toffee Masthead Banner', objective:'Awareness & Consideration', objectives:['Awareness','Consideration','Traffic'], platforms:['Mobile App','Web'], type:'Masthead', previewLabel:'MASTHEAD · 1200×300', buyingModel:'Daily roadblock', avail:'limited',
+        description:'Persistent clickable masthead across Toffee home placements.',
+        plans:[{label:'High-Reach',amount:'BDT 2 lac',unit:'/ day',sub:'Minimum 20 days'},{label:'Full Tournament',amount:'BDT 1 lac',unit:'/ day',sub:'39-day presence'}] },
+      { id:'commercial', name:'Commercial Minutes', objective:'Awareness & Consideration', objectives:['Awareness','Consideration'], platforms:['Mobile App','Connected TV'], type:'Commercial Minutes', previewLabel:'VIDEO · 16:9 · 10s', buyingModel:'Per spot', avail:'available',
+        description:'In-stream commercial minutes served around live match moments.',
+        moments:'Pre-match · Half-time · Cooling Break · Match-end',
+        plans:[{label:'Per spot',amount:'BDT 30K',unit:'/ spot',sub:''}] },
+      { id:'preroll', name:'Toffee Pre-roll', objective:'Awareness & Consideration', objectives:['Awareness','Consideration','Traffic'], platforms:['Mobile App','Web'], type:'Pre-roll', previewLabel:'PRE-ROLL · 16:9 · 10s', buyingModel:'Completed view', avail:'available',
+        description:'Non-skippable pre-roll served before on-demand and live content.',
+        plans:[{label:'High-Reach',amount:'TK 1.5',unit:'/ completed view',sub:'Minimum 20 days'},{label:'Full Tournament',amount:'TK 1',unit:'/ completed view',sub:'39-day presence'}] },
+      { id:'ctv', name:'Connected TV Reach', objective:'Big-screen awareness', objectives:['Awareness'], platforms:['Connected TV'], type:null, previewLabel:'CTV · ANDROID / TIZEN', buyingModel:'TV + digital targeting', avail:'confirm',
+        description:'Extend reach to connected television households on Android TV, Smart TV and Tizen.',
+        plans:[{label:'Custom',amount:'On request',unit:'',sub:'Pricing confirmed by Banglalink'}] },
+      { id:'brandlift', name:'Brand Lift Survey', objective:'Campaign impact measurement', objectives:['Brand Lift'], platforms:['Mobile App','Web','Connected TV'], type:null, previewLabel:'MEASUREMENT · SURVEY', buyingModel:'Add-on package', avail:'confirm',
+        description:'Post-campaign survey measuring awareness and consideration shift.',
+        plans:[{label:'Add-on',amount:'On request',unit:'',sub:'Pricing confirmed by Banglalink'}] },
+      { id:'sponsorship', name:'Entertainment / Merchandise Sponsorship', objective:'Premium association', objectives:['Awareness'], platforms:['Mobile App','Web'], type:'Sponsorship', previewLabel:'SPONSORSHIP · PACKAGE', buyingModel:'Custom package', avail:'confirm',
+        description:'FIFA-related entertainment shows and merchandise associations.',
+        plans:[{label:'Custom',amount:'On request',unit:'',sub:'Pricing confirmed by Banglalink'}] }
+    ];
+  }
+
+  get AVAIL() {
+    return {
+      available:'Available',
+      limited:'Limited — daily roadblock',
+      confirm:'Subject to confirmation'
+    };
+  }
+
+  get CONTEXT_GROUPS() {
+    return [
+      { key:'matchContext', title:'Match Context', opts:['All Matches','Premium Matches','Group Stage','Semi-final','Final'] },
+      { key:'matchMoment', title:'Match Moment', opts:['Pre-match','Half-time','Cooling Break','Match-end'] },
+      { key:'audience', title:'Audience Signals', opts:['Football Viewers','Sports Viewers','Heavy Toffee Users','Connected TV Viewers','Banglalink Users','Dhaka','Chattogram','Sylhet'] }
+    ];
+  }
+  get INVENTORY_GROUPS() {
+    return [
+      { key:'objective', title:'Objective', opts:['Awareness','Consideration','Traffic','Brand Lift'] },
+      { key:'platform', title:'Platform', opts:['Mobile App','Web','Connected TV'] },
+      { key:'type', title:'Inventory Type', opts:['Splash','Masthead','Pre-roll','Commercial Minutes','Sponsorship'] }
+    ];
+  }
+
+  toggleFilter(group, label) {
+    this.setState(s => {
+      const g = { ...s.filters[group] };
+      g[label] = !g[label];
+      return { filters: { ...s.filters, [group]: g } };
+    });
+  }
+  clearAll = () => this.setState({ filters:{ objective:{}, platform:{}, type:{}, matchContext:{}, matchMoment:{}, audience:{} } });
+  toggleBasket(id) {
+    this.setState(s => ({ basket: s.basket.includes(id) ? s.basket.filter(x=>x!==id) : [...s.basket, id] }));
+  }
+  setPlan(id, idx){ this.setState(s => ({ plan: { ...s.plan, [id]: idx } })); }
+  selected(group){ const f=this.state.filters[group]; return Object.keys(f).filter(k=>f[k]); }
+  updateForm(key, val){ this.setState(s => ({ form: { ...s.form, [key]: val } })); }
+  setObjective(o){ this.setState(s => ({ form: { ...s.form, objective: o } })); }
+  submitReq = () => {
+    const f = this.state.form;
+    const inv = this.state.basket.map(id => this.DATA.find(d=>d.id===id).name);
+    const prefGroups = ['audience','matchContext','matchMoment','platform'];
+    const prefs = []; prefGroups.forEach(g => this.selected(g).forEach(l => prefs.push(l)));
+    const id = 'REQ-2026-' + String(148 + this.state.requisitions.length).padStart(4,'0');
+    const req = { id, campaign:f.campaignName||'Untitled campaign', brand:f.brand, agency:f.agency, objective:f.objective, inventory:inv, prefs, flightStart:f.flightStart, flightEnd:f.flightEnd, budget:f.budget, landingUrl:f.landingUrl, creativeNotes:f.creativeNotes, bnotes:f.bnotes, status:'Submitted' };
+    this.setState(s => ({ requisitions:[...s.requisitions, req], submitted:true, lastReqId:id }));
+  };
+  newCampaign = () => this.setState({ submitted:false, basket:[], form:{ campaignName:'', brand:'', agency:'', objective:'', flightStart:'', flightEnd:'', budget:'', landingUrl:'', creativeNotes:'', bnotes:'' } });
+  editReq = () => this.setState({ submitted:false });
+  updateInternal(id, val){ this.setState(s => ({ requisitions: s.requisitions.map(r => r.id===id ? { ...r, internalNotes:val } : r) })); }
+  setStatus(id, status){ this.setState(s => ({ requisitions: s.requisitions.map(r => r.id===id ? { ...r, status } : r) })); }
+  getOps(id){ const b={invConfirmed:{},pricingConfirmed:false,creativeReviewed:false,complianceCleared:false,reportSource:'none'}; return {...b, ...(this.state.ops[id]||{})}; }
+  patchOps(id, fn){ this.setState(s=>{ const b={invConfirmed:{},pricingConfirmed:false,creativeReviewed:false,complianceCleared:false,reportSource:'none'}; const cur={...b,...(s.ops[id]||{})}; return { ops:{...s.ops,[id]:fn(cur)} }; }); }
+  toggleInvConfirm(id,name){ this.patchOps(id, c=>({...c, invConfirmed:{...c.invConfirmed,[name]:!c.invConfirmed[name]}})); }
+  togglePricing(id){ this.patchOps(id, c=>({...c, pricingConfirmed:!c.pricingConfirmed})); }
+  toggleCreative(id){ this.patchOps(id, c=>({...c, creativeReviewed:!c.creativeReviewed})); }
+  toggleCompliance(id){ this.patchOps(id, c=>({...c, complianceCleared:!c.complianceCleared})); }
+  setReportSource(id,v){ this.patchOps(id, c=>({...c, reportSource:v})); }
+  setSelectedReport = (id) => this.setState({ selectedReport: id });
+  triggerExport(type){ const msgs={pdf:'Preparing PDF export…',csv:'CSV download started.',share:'Report link copied to clipboard.'}; this.setState({reportFeedback:msgs[type]||'Done.'}); setTimeout(()=>this.setState({reportFeedback:null}),2500); }
+
+  renderVals() {
+    const navDefs = [
+      { key:'inventory', label:'Inventory Planner' },
+      { key:'builder', label:'Campaign Builder' },
+      { key:'approvals', label:'Approval Console' },
+      { key:'report', label:'Campaign Report' }
+    ];
+    const navItems = navDefs.map(n => ({
+      label:n.label, active:this.state.nav===n.key, inactive:this.state.nav!==n.key,
+      onClick:()=>this.setState({nav:n.key})
+    }));
+
+    const titles = {
+      inventory:['Inventory Planner','Plan FIFA World Cup 2026 inventory by objective, audience, platform, and match moment.'],
+      builder:['Campaign Builder','Submit a structured campaign requisition to Banglalink.'],
+      approvals:['Approval Console','Banglalink manual review and activation of submitted requisitions.'],
+      report:['Campaign Report','Post-campaign performance reporting from confirmed CSV data.']
+    };
+
+    const roles = [
+      { label:'Agency', active:this.state.role==='agency', inactive:this.state.role!=='agency', onClick:()=>this.setState({role:'agency'}) },
+      { label:'Banglalink Admin', active:this.state.role==='admin', inactive:this.state.role!=='admin', onClick:()=>this.setState({role:'admin'}) }
+    ];
+
+    const mkGroups = (defs) => defs.map(gd => ({
+      title:gd.title,
+      options: gd.opts.map(o => ({
+        label:o, active:!!this.state.filters[gd.key][o], off:!this.state.filters[gd.key][o],
+        toggle:()=>this.toggleFilter(gd.key,o)
+      }))
+    }));
+    const contextGroups = mkGroups(this.CONTEXT_GROUPS);
+    const inventoryGroups = mkGroups(this.INVENTORY_GROUPS);
+
+    const objSel=this.selected('objective'), platSel=this.selected('platform'), typeSel=this.selected('type');
+    const visible = this.DATA.filter(it => {
+      if (objSel.length && !objSel.some(o=>it.objectives.includes(o))) return false;
+      if (platSel.length && !platSel.some(p=>it.platforms.includes(p))) return false;
+      if (typeSel.length && (!it.type || !typeSel.includes(it.type))) return false;
+      return true;
+    });
+    const visibleInventory = visible.map(it => {
+      const idx = Math.min(this.state.plan[it.id]||0, it.plans.length-1);
+      const p = it.plans[idx];
+      return {
+        ...it,
+        hasType:!!it.type, hasMoments:!!it.moments, moments:it.moments||'',
+        availLabel:this.AVAIL[it.avail],
+        availAvailable:it.avail==='available', availLimited:it.avail==='limited', availConfirm:it.avail==='confirm',
+        hasPlanToggle:it.plans.length>1,
+        planTabs: it.plans.map((pl,i)=>({ label:pl.label, active:i===idx, inactive:i!==idx, onClick:()=>this.setPlan(it.id,i) })),
+        amount:p.amount, unit:p.unit, sub:p.sub, hasSub:!!p.sub,
+        added:this.state.basket.includes(it.id), notAdded:!this.state.basket.includes(it.id),
+        onAdd:()=>this.toggleBasket(it.id)
+      };
+    });
+
+    const basketItems = this.state.basket.map(id => {
+      const it = this.DATA.find(d=>d.id===id);
+      const idx = Math.min(this.state.plan[id]||0, it.plans.length-1);
+      const p = it.plans[idx];
+      return { name:it.name, rateShort:(p.amount + (p.unit?' '+p.unit:'')), onRemove:()=>this.toggleBasket(id) };
+    });
+
+    // basket prefs = context groups only
+    const prefGroups = ['matchContext','matchMoment','audience'];
+    const prefChips = [];
+    prefGroups.forEach(g => this.selected(g).forEach(l => prefChips.push({ label:l, onRemove:()=>this.toggleFilter(g,l) })));
+
+    // plan summary bar = every active filter
+    const allGroups = ['objective','platform','type','matchContext','matchMoment','audience'];
+    const planChips = [];
+    allGroups.forEach(g => this.selected(g).forEach(l => planChips.push({ label:l, onRemove:()=>this.toggleFilter(g,l) })));
+
+    const isInventory = this.state.nav==='inventory';
+    const isBuilder = this.state.nav==='builder';
+
+    // ---- Campaign Builder ----
+    const f = this.state.form;
+    const objOptions = ['Awareness','Consideration','Traffic','Brand Lift'].map(o => ({ label:o, active:f.objective===o, inactive:f.objective!==o, onClick:()=>this.setObjective(o) }));
+    const builderInventory = this.state.basket.map(id => {
+      const it = this.DATA.find(d=>d.id===id);
+      const idx = Math.min(this.state.plan[id]||0, it.plans.length-1);
+      const p = it.plans[idx];
+      return { name:it.name, rateShort:(p.amount + (p.unit?' '+p.unit:'')), onRemove:()=>this.toggleBasket(id) };
+    });
+    const fmtDate = (d)=>{ if(!d) return '—'; try { return new Date(d).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}); } catch(e){ return d; } };
+    const flightLabel = (f.flightStart && f.flightEnd) ? (fmtDate(f.flightStart)+' – '+fmtDate(f.flightEnd)) : '—';
+    const builderContextGroups = mkGroups([
+      { key:'audience', title:'Audience & Context Preferences', opts:['Football Viewers','Sports Viewers','Heavy Toffee Users','Banglalink Users','Connected TV Viewers','Dhaka','Chattogram','Sylhet'] },
+      { key:'matchContext', title:'Match Context', opts:['Premium Matches','Final','Semi-final','Group Stage','All Matches'] },
+      { key:'matchMoment', title:'Match Moment', opts:['Pre-match','Half-time','Cooling Break','Match-end'] },
+      { key:'platform', title:'Platform', opts:['Mobile App','Web','Connected TV'] }
+    ]);
+    const builderPrefChips = [];
+    ['audience','matchContext','matchMoment','platform'].forEach(g => this.selected(g).forEach(l => builderPrefChips.push(l)));
+    const onField = (k)=>(e)=>this.updateForm(k, e.target.value);
+    const canSubmit = (f.campaignName.trim().length>0) && this.state.basket.length>0;
+    const readyDefs = [
+      { label:'Campaign name', done:f.campaignName.trim().length>0, required:true },
+      { label:'Selected inventory', done:this.state.basket.length>0, required:true },
+      { label:'Campaign objective', done:!!f.objective, required:false },
+      { label:'Flight dates', done:!!(f.flightStart && f.flightEnd), required:false },
+      { label:'Estimated budget', done:(f.budget||'').trim().length>0, required:false },
+      { label:'Audience & context', done:builderPrefChips.length>0, required:false }
+    ];
+    const readyDone = readyDefs.filter(r=>r.done).length;
+    const readyPct = Math.round(readyDone/readyDefs.length*100);
+    const readiness = readyDefs.map(r=>({ label:r.label, done:r.done, notDone:!r.done, required:r.required, showRequired:r.required && !r.done }));
+    const lastReq = this.state.requisitions.find(r=>r.id===this.state.lastReqId) || {};
+
+    // ---- Approval Console ----
+    const isApprovals = this.state.nav==='approvals';
+    const PIPE = ['Draft','Submitted','Under Review','Confirmed','Live','Completed','Report Ready'];
+    const kindOf = (st) => ['Confirmed','Live','Completed','Report Ready'].includes(st) ? 'solid' : (st==='Under Review' ? 'ring' : 'grey');
+    const fmtRange = (a,b)=> (a&&b) ? (fmtDate(a)+' \u2013 '+fmtDate(b)) : '\u2014';
+    const reqRows = this.state.requisitions.map(r => {
+      const k = kindOf(r.status);
+      return {
+        id:r.id, campaign:r.campaign, brand:r.brand||'\u2014', agency:r.agency||'\u2014',
+        invLabel:r.inventory.length+' '+(r.inventory.length===1?'placement':'placements'),
+        dates:fmtRange(r.flightStart,r.flightEnd), budget:r.budget||'\u2014', status:r.status,
+        kSolid:k==='solid', kRing:k==='ring', kGrey:k==='grey',
+        bg:(r.id===this.state.selectedReq)?'#f6f6f6':'#fff',
+        onSelect:()=>this.setState({selectedReq:r.id})
+      };
+    });
+    const sel = this.state.requisitions.find(r=>r.id===this.state.selectedReq);
+    let det = null;
+    if (sel) {
+      const stage = sel.status;
+      const branch = !PIPE.includes(stage);
+      const ci = branch ? PIPE.indexOf('Under Review') : PIPE.indexOf(stage);
+      const steps = PIPE.map((label,i)=>{
+        const done=i<ci, current=(i===ci)&&!branch;
+        return { label, done, current, future:!done&&!current,
+          isFirst:i===0, notFirst:i!==0, isLast:i===PIPE.length-1, notLast:i!==PIPE.length-1,
+          leftFill:i<=ci, leftEmpty:!(i<=ci), rightFill:i<ci, rightEmpty:!(i<ci) };
+      });
+      const k = kindOf(stage);
+      const isApproved = ['Confirmed','Live','Completed','Report Ready'].includes(stage);
+      const isLive = ['Live','Completed','Report Ready'].includes(stage);
+      const isCompleted = ['Completed','Report Ready'].includes(stage);
+
+      const ops = this.getOps(sel.id);
+      const nameToAvail = {}; this.DATA.forEach(d=>{ nameToAvail[d.name]=d.avail; });
+      const invItems = sel.inventory.map(name=>{
+        const av = nameToAvail[name]||'confirm';
+        const confirmed = !!ops.invConfirmed[name];
+        return { name, availLabel:this.AVAIL[av], availSolid:av==='available', availRing:av==='limited', availGrey:av==='confirm',
+          confirmed, off:!confirmed, onConfirm:()=>this.toggleInvConfirm(sel.id,name) };
+      });
+      const invTotal = invItems.length;
+      const invDone = invItems.filter(i=>i.confirmed).length;
+      const invAll = invTotal>0 && invDone===invTotal;
+
+      const cAvail=invAll, cPrice=ops.pricingConfirmed, cCreative=ops.creativeReviewed, cCompliance=ops.complianceCleared;
+      const checksDone=[cAvail,cPrice,cCreative,cCompliance].filter(Boolean).length;
+      const allChecks=checksDone===4;
+      const checks=[
+        { label:'Inventory availability confirmed', done:cAvail, manual:false, onToggle:()=>{} },
+        { label:'Pricing & rate card confirmed', done:cPrice, manual:false, onToggle:()=>{} },
+        { label:'Creative & targeting reviewed', done:cCreative, manual:true, onToggle:()=>this.toggleCreative(sel.id) },
+        { label:'Brand safety & compliance cleared', done:cCompliance, manual:true, onToggle:()=>this.toggleCompliance(sel.id) }
+      ].map(c=>({ ...c, notDone:!c.done, locked:!c.manual }));
+
+      const tile=(label,value,kind)=>({ label, value, tSolid:kind==='solid', tRing:kind==='ring', tGrey:kind==='grey' });
+      const branchLabel = branch?stage:'';
+      const controlTiles=[
+        tile('Inventory', invDone+'/'+invTotal+' confirmed', invAll?'solid':(invDone>0?'ring':'grey')),
+        tile('Pricing', cPrice?'Confirmed':'Pending', cPrice?'solid':'grey'),
+        tile('Approval', isApproved?'Approved':(branch?branchLabel:'In review'), isApproved?'solid':(branch?'grey':'ring')),
+        tile('Activation', isLive?'Live':(stage==='Confirmed'?'Ready':'Not activated'), isLive?'solid':(stage==='Confirmed'?'ring':'grey')),
+        tile('Reporting', ops.reportSource==='ready'?'Report ready':(ops.reportSource==='connected'?'Connected':'Not connected'), ops.reportSource==='ready'?'solid':(ops.reportSource==='connected'?'ring':'grey'))
+      ];
+
+      let activationMode; if(stage==='Live') activationMode='live'; else if(isCompleted) activationMode='completed'; else if(stage==='Confirmed') activationMode='ready'; else activationMode='locked';
+      let reportMode; if(stage==='Report Ready'||ops.reportSource==='ready') reportMode='ready'; else if(!isLive) reportMode='locked'; else reportMode=(ops.reportSource==='connected')?'connected':'disconnected';
+      const canGenerate = stage==='Completed' && ops.reportSource==='connected';
+
+      det = {
+        id:sel.id, campaign:sel.campaign, brand:sel.brand||'\u2014', agency:sel.agency||'\u2014', objective:sel.objective||'\u2014',
+        prefs:sel.prefs||[], hasPrefs:(sel.prefs||[]).length>0,
+        dates:fmtRange(sel.flightStart,sel.flightEnd), budget:sel.budget||'\u2014',
+        creativeNotes:sel.creativeNotes||'\u2014', bnotes:sel.bnotes||'\u2014',
+        internalNotes:sel.internalNotes||'', onInternal:(e)=>this.updateInternal(sel.id, e.target.value),
+        status:stage, kSolid:k==='solid', kRing:k==='ring', kGrey:k==='grey',
+        branch, branchLabel, steps,
+        controlTiles,
+        checks, checksDone,
+        apReview:!branch&&!isApproved, apApproved:isApproved, apBranch:branch,
+        approveReady:!branch&&!isApproved&&allChecks, approveBlocked:!branch&&!isApproved&&!allChecks,
+        onApprove:()=>{ if(allChecks) this.setStatus(sel.id,'Confirmed'); },
+        onRequest:()=>this.setStatus(sel.id,'Changes Requested'),
+        onReject:()=>this.setStatus(sel.id,'Rejected'),
+        onReopen:()=>this.setStatus(sel.id,'Under Review'),
+        invItems, invDone, invTotal,
+        pricePending:!cPrice, priceConfirmed:cPrice, onTogglePrice:()=>this.togglePricing(sel.id),
+        actLocked:activationMode==='locked', actReady:activationMode==='ready', actLive:activationMode==='live', actCompleted:activationMode==='completed',
+        onActivate:()=>this.setStatus(sel.id,'Live'), onComplete:()=>this.setStatus(sel.id,'Completed'),
+        rpLocked:reportMode==='locked', rpDisconnected:reportMode==='disconnected', rpConnected:reportMode==='connected', rpReady:reportMode==='ready',
+        canGenerate, genLocked:reportMode==='connected'&&!canGenerate,
+        onConnect:()=>this.setReportSource(sel.id,'connected'), onDisconnect:()=>this.setReportSource(sel.id,'none'),
+        onGenerate:()=>{ this.setReportSource(sel.id,'ready'); this.setStatus(sel.id,'Report Ready'); },
+        onViewReport:()=>this.setState({nav:'report'})
+      };
+    }
+
+    // ---- Campaign Report ----
+    const isReport = this.state.nav === 'report';
+    const reportCampaigns = this.state.requisitions
+      .filter(r => r.status === 'Report Ready')
+      .map(r => ({
+        id:r.id, campaign:r.campaign, brand:r.brand||'\u2014', agency:r.agency||'\u2014',
+        dates:fmtRange(r.flightStart, r.flightEnd), objective:r.objective||'\u2014',
+        bg: r.id===this.state.selectedReport ? '#f6f6f6' : '#fff',
+        active:r.id===this.state.selectedReport, inactive:r.id!==this.state.selectedReport,
+        onSelect:()=>this.setState({selectedReport:r.id})
+      }));
+    const selRpt = this.state.requisitions.find(r=>r.id===this.state.selectedReport);
+    const rdRaw = selRpt ? (this.state.reportData[selRpt.id]||null) : null;
+    let rpt = null;
+    if (selRpt && rdRaw) {
+      rpt = {
+        id:selRpt.id, campaign:selRpt.campaign, brand:selRpt.brand||'\u2014', agency:selRpt.agency||'\u2014',
+        objective:selRpt.objective||'\u2014', dates:fmtRange(selRpt.flightStart,selRpt.flightEnd), budget:selRpt.budget||'\u2014',
+        metrics:rdRaw.metrics,
+        placements: rdRaw.placements.map(p=>({
+          ...p, fillStr:p.fillPct+'%',
+          fillSolid:p.fillPct>=90, fillRing:p.fillPct>=70&&p.fillPct<90, fillGrey:p.fillPct<70
+        })),
+        audienceSplit:rdRaw.audienceSplit,
+        momentSplit:rdRaw.momentSplit,
+        brandLift:rdRaw.brandLift,
+        hasBrandLift:rdRaw.hasBrandLift,
+        opsNotes:rdRaw.opsNotes,
+        generatedDate:rdRaw.generatedDate,
+        confirmedBy:rdRaw.confirmedBy,
+        csvFile:rdRaw.csvFile,
+        verdictLabel:rdRaw.verdict?rdRaw.verdict.label:'',
+        verdictSub:rdRaw.verdict?rdRaw.verdict.sub:'',
+        heroMetrics:rdRaw.metrics.slice(0,3),
+        secondaryMetrics:rdRaw.metrics.slice(3),
+        requestedAudience:(selRpt.prefs||[]).map(p=>({label:p})),
+        hasRequestedAudience:(selRpt.prefs||[]).length>0,
+        feedbackMsg:this.state.reportFeedback||'',
+        hasFeedback:!!this.state.reportFeedback,
+        onExportPdf:()=>this.triggerExport('pdf'),
+        onDownloadCsv:()=>this.triggerExport('csv'),
+        onShare:()=>this.triggerExport('share')
+      };
+    }
+
+    return {
+      navItems, roles,
+      screenTitle: titles[this.state.nav][0],
+      screenSubtitle: titles[this.state.nav][1],
+      avatarInitials: this.state.role==='admin' ? 'BL' : 'AG',
+      isInventory,
+      isBuilder,
+      isBuilderForm: isBuilder && !this.state.submitted,
+      isSubmitted: isBuilder && this.state.submitted,
+      isApprovals,
+      isApprovalsAdmin: isApprovals && this.state.role==='admin',
+      isApprovalsGate: isApprovals && this.state.role!=='admin',
+      isReport,
+      reportCampaigns, hasReportCampaigns:reportCampaigns.length>0, noReportCampaigns:reportCampaigns.length===0,
+      rpt, hasRpt:!!rpt, noRpt:!rpt,
+      isStub: !isInventory && !isBuilder && !isApprovals && !isReport,
+      goInventory:()=>this.setState({nav:'inventory'}),
+      goBuilder:()=>this.setState({nav:'builder'}),
+      goApprovals:()=>this.setState({nav:'approvals', role:'admin', selectedReq:this.state.lastReqId||this.state.selectedReq}),
+      switchAdmin:()=>this.setState({role:'admin'}),
+      reqRows, reqCount:reqRows.length, hasReqs:reqRows.length>0,
+      det, hasDet:!!det, noDet:!det,
+      submitReq:this.submitReq, newCampaign:this.newCampaign, editReq:this.editReq,
+      canSubmit, cannotSubmit:!canSubmit,
+      form:f, fName:onField('campaignName'), fBrand:onField('brand'), fAgency:onField('agency'),
+      fStart:onField('flightStart'), fEnd:onField('flightEnd'), fBudget:onField('budget'),
+      fUrl:onField('landingUrl'), fCreative:onField('creativeNotes'), fNotes:onField('bnotes'),
+      objOptions, readiness, readyDone, readyTotal:readyDefs.length, readyPct,
+      builderInventory, builderInvHas:builderInventory.length>0, builderInvEmpty:builderInventory.length===0, builderInvCount:builderInventory.length,
+      builderContextGroups, builderPrefChips, hasBuilderPrefs:builderPrefChips.length>0,
+      sumCampaign:f.campaignName||'Untitled campaign', sumBrand:f.brand||'—', sumAgency:f.agency||'—',
+      sumObjective:f.objective||'—', sumBudget:f.budget||'—', flightLabel,
+      lastReq,
+      contextGroups, inventoryGroups, clearAll:this.clearAll,
+      visibleInventory, resultCount:visibleInventory.length,
+      hasResults:visibleInventory.length>0, noResults:visibleInventory.length===0,
+      basketItems, basketCount:this.state.basket.length,
+      basketEmpty:this.state.basket.length===0, basketHasItems:this.state.basket.length>0,
+      prefChips, hasPrefs:prefChips.length>0,
+      planChips, hasPlan:planChips.length>0, noPlan:planChips.length===0
+    };
+  }
+}
+</script>
+</body>
+</html>
